@@ -9576,12 +9576,6 @@
 		(uuid "449c90e9-b289-46cd-ad29-b7fe15d7735e")
 	)
 	(junction
-		(at 157.48 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "457672bb-9e4a-4906-a0fc-ec1da44d7e5f")
-	)
-	(junction
 		(at 95.25 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10286,16 +10280,6 @@
 			(type default)
 		)
 		(uuid "12950413-6b7f-4bda-bc8a-e3f1022b04ae")
-	)
-	(wire
-		(pts
-			(xy 160.02 246.38) (xy 160.02 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12efd769-a16a-428e-be5f-f826b17dd657")
 	)
 	(wire
 		(pts
@@ -11576,16 +11560,6 @@
 			(type default)
 		)
 		(uuid "84e7b54b-952e-4e84-9302-ae221f713c49")
-	)
-	(wire
-		(pts
-			(xy 160.02 248.92) (xy 157.48 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84f6e846-fb77-4c7a-a9df-346c4a38d633")
 	)
 	(wire
 		(pts
@@ -41922,83 +41896,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 160.02 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d82cb1b-9f33-4f82-acfa-56bcf025897a")
-		(property "Reference" "#PWR074"
-			(at 160.02 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 160.02 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 160.02 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca41ab89-b85f-415c-91e7-6c4d881bed3d")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "#PWR074")
 					(unit 1)
 				)
 			)
