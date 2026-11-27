@@ -10469,16 +10469,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 149.86) (xy 95.25 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23dd19c4-41e8-458a-861a-f2baf3892264")
-	)
-	(wire
-		(pts
 			(xy 481.33 250.19) (xy 481.33 254)
 		)
 		(stroke
@@ -11896,6 +11886,16 @@
 			(type default)
 		)
 		(uuid "9bf06667-53d8-47a9-9512-51cd4220fdba")
+	)
+	(wire
+		(pts
+			(xy 77.47 149.86) (xy 95.25 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bf6a850-b547-4ec6-8dc0-90a94f904e54")
 	)
 	(wire
 		(pts
@@ -29903,6 +29903,16 @@
 		)
 		(uuid "b36448ca-ecd9-4136-8016-c956ff44cd36")
 	)
+	(label "NRST"
+		(at 77.47 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b41e70cb-96ea-4580-8932-a441b1e20779")
+	)
 	(label "CAN1_L"
 		(at 539.75 238.76 0)
 		(effects
@@ -30123,7 +30133,7 @@
 		)
 		(uuid "f5dbb803-7b77-4e96-82ec-161d3ef25623")
 	)
-	(label "DEBUG_NJTRST"
+	(label "NRST"
 		(at 190.5 135.89 0)
 		(effects
 			(font
@@ -30152,6 +30162,16 @@
 			(justify left bottom)
 		)
 		(uuid "fe226db3-3b8f-4c22-ad51-7b443ab01ab4")
+	)
+	(label "NRST"
+		(at 71.12 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe3f6f29-3742-496b-9e95-a0cdbd11cbf0")
 	)
 	(symbol
 		(lib_id "RT9013-33GB:RT9013-33GB")
