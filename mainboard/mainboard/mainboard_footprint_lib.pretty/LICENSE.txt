@@ -1,0 +1,11 @@
+Link to the license is here:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+No changes were made.
+Additional information about the license can be found here:
+https://www.snapeda.com/about/FAQ/#license
+
+The files here were from SnapMagic Search.
+Link to the component sources:
+TCAN1042HGVDRQ1 "https://www.snapeda.com/parts/TCAN1042HGVDRQ1/Texas Instruments/view-part/?ref=search&t=TCAN1042HGVDRQ1"
+
