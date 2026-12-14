@@ -1,0 +1,9 @@
+Source & license, built from the KiCad Libraries (CC-BY-SA 4.0)
+Link to the license is here:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional information about the license can be found here:
+The files here were from protoflow.ai library symbols.
+Link to the component source:
+STM32H7R7I8Tx "https://www.protoflow.ai/library/symbols/MCU_ST_STM32H7/STM32H7R7I8Tx"
+
