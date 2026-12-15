@@ -2,14 +2,14 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-(symbol "STM32H7R7I8Tx"
+	(symbol "STM32H7R7I8Tx"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -53.34 102.87 0)
+			(at -24.638 -7.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20,7 +20,7 @@
 			)
 		)
 		(property "Value" "STM32H7R7I8Tx"
-			(at 38.1 102.87 0)
+			(at -16.002 -7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -88,8 +88,8 @@
 		)
 		(symbol "STM32H7R7I8Tx_0_1"
 			(rectangle
-				(start -53.34 -99.06)
-				(end 53.34 101.6)
+				(start -25.4 -10.16)
+				(end 0 -138.43)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -101,7 +101,7 @@
 		)
 		(symbol "STM32H7R7I8Tx_1_1"
 			(pin power_in line
-				(at -35.56 106.68 270)
+				(at -30.48 -87.63 0)
 				(length 5.08)
 				(name "VBAT"
 					(effects
@@ -121,6 +121,7 @@
 			(pin bidirectional line
 				(at 58.42 -22.86 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC13"
 					(effects
 						(font
@@ -144,6 +145,7 @@
 			(pin bidirectional line
 				(at 58.42 -25.4 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC14"
 					(effects
 						(font
@@ -163,6 +165,7 @@
 			(pin bidirectional line
 				(at 58.42 -27.94 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC15"
 					(effects
 						(font
@@ -182,7 +185,7 @@
 				(alternate "RCC_OSC32_OUT" bidirectional line)
 			)
 			(pin power_in line
-				(at -33.02 106.68 270)
+				(at -30.48 -85.09 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -200,7 +203,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(name "VSS"
 					(effects
@@ -220,6 +223,7 @@
 			(pin bidirectional line
 				(at 58.42 -63.5 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE3"
 					(effects
 						(font
@@ -245,6 +249,7 @@
 			(pin bidirectional line
 				(at 58.42 -66.04 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE4"
 					(effects
 						(font
@@ -273,6 +278,7 @@
 			(pin bidirectional line
 				(at 58.42 -68.58 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE5"
 					(effects
 						(font
@@ -301,6 +307,7 @@
 			(pin bidirectional line
 				(at 58.42 -71.12 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE6"
 					(effects
 						(font
@@ -329,7 +336,7 @@
 				(alternate "TIM1_BKIN2" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -348,7 +355,7 @@
 				)
 			)
 			(pin power_in line
-				(at -30.48 106.68 270)
+				(at -30.48 -82.55 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -366,8 +373,9 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -104.14 90)
+				(at -58.42 -66.04 0)
 				(length 5.08)
+				(hide yes)
 				(name "VSSSMPS"
 					(effects
 						(font
@@ -384,8 +392,9 @@
 				)
 			)
 			(pin power_in line
-				(at -58.42 86.36 0)
+				(at -58.42 -68.58 0)
 				(length 5.08)
+				(hide yes)
 				(name "VLXSMPS"
 					(effects
 						(font
@@ -402,8 +411,9 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 106.68 270)
+				(at -58.42 -63.5 0)
 				(length 5.08)
+				(hide yes)
 				(name "VDDSMPS"
 					(effects
 						(font
@@ -420,8 +430,9 @@
 				)
 			)
 			(pin input line
-				(at -58.42 76.2 0)
+				(at -58.42 -71.12 0)
 				(length 5.08)
+				(hide yes)
 				(name "VFBSMPS"
 					(effects
 						(font
@@ -440,6 +451,7 @@
 			(pin bidirectional line
 				(at -58.42 -43.18 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF5"
 					(effects
 						(font
@@ -463,6 +475,7 @@
 			(pin bidirectional line
 				(at -58.42 -45.72 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF6"
 					(effects
 						(font
@@ -487,6 +500,7 @@
 			(pin bidirectional line
 				(at -58.42 -48.26 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF7"
 					(effects
 						(font
@@ -511,6 +525,7 @@
 			(pin bidirectional line
 				(at -58.42 -50.8 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF8"
 					(effects
 						(font
@@ -538,6 +553,7 @@
 			(pin bidirectional line
 				(at -58.42 -53.34 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF9"
 					(effects
 						(font
@@ -563,6 +579,7 @@
 			(pin bidirectional line
 				(at -58.42 -55.88 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF10"
 					(effects
 						(font
@@ -589,6 +606,7 @@
 			(pin bidirectional line
 				(at -58.42 -12.7 0)
 				(length 5.08)
+				(hide yes)
 				(name "PH0"
 					(effects
 						(font
@@ -608,6 +626,7 @@
 			(pin bidirectional line
 				(at -58.42 -15.24 0)
 				(length 5.08)
+				(hide yes)
 				(name "PH1"
 					(effects
 						(font
@@ -625,7 +644,7 @@
 				(alternate "RCC_OSC_OUT" bidirectional line)
 			)
 			(pin input line
-				(at -58.42 96.52 0)
+				(at -30.48 -17.78 0)
 				(length 5.08)
 				(name "NRST"
 					(effects
@@ -643,7 +662,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -662,7 +681,7 @@
 				)
 			)
 			(pin power_in line
-				(at -27.94 106.68 270)
+				(at -30.48 -80.01 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -682,6 +701,7 @@
 			(pin bidirectional line
 				(at 58.42 10.16 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC0"
 					(effects
 						(font
@@ -704,7 +724,7 @@
 				(alternate "SAI2_FS_B" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 7.62 180)
+				(at 5.08 -101.6 180)
 				(length 5.08)
 				(name "PC1"
 					(effects
@@ -740,7 +760,7 @@
 				(alternate "TAMP_OUT8" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 5.08 180)
+				(at 5.08 -104.14 180)
 				(length 5.08)
 				(name "PC2"
 					(effects
@@ -770,6 +790,7 @@
 			(pin bidirectional line
 				(at 58.42 2.54 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC3"
 					(effects
 						(font
@@ -796,7 +817,7 @@
 				(alternate "TIM1_CH2" bidirectional line)
 			)
 			(pin power_in line
-				(at 0 -104.14 90)
+				(at -30.48 -125.73 0)
 				(length 5.08)
 				(name "VSSA"
 					(effects
@@ -814,7 +835,7 @@
 				)
 			)
 			(pin input line
-				(at -58.42 83.82 0)
+				(at -30.48 -128.27 0)
 				(length 5.08)
 				(name "VREFM"
 					(effects
@@ -832,7 +853,7 @@
 				)
 			)
 			(pin input line
-				(at -58.42 81.28 0)
+				(at -30.48 -46.99 0)
 				(length 5.08)
 				(name "VREFP"
 					(effects
@@ -850,7 +871,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 106.68 270)
+				(at -30.48 -49.53 0)
 				(length 5.08)
 				(name "VDDA"
 					(effects
@@ -868,7 +889,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 58.42 96.52 180)
+				(at 5.08 -85.09 180)
 				(length 5.08)
 				(name "PA0"
 					(effects
@@ -905,7 +926,7 @@
 				(alternate "USART2_NSS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 93.98 180)
+				(at 5.08 -53.34 180)
 				(length 5.08)
 				(name "PA1"
 					(effects
@@ -939,7 +960,7 @@
 				(alternate "USART2_RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 91.44 180)
+				(at 5.08 -57.15 180)
 				(length 5.08)
 				(name "PA2"
 					(effects
@@ -971,7 +992,7 @@
 				(alternate "USART2_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 88.9 180)
+				(at 5.08 -59.69 180)
 				(length 5.08)
 				(name "PA3"
 					(effects
@@ -1005,7 +1026,7 @@
 				(alternate "USART2_RX" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1024,7 +1045,7 @@
 				)
 			)
 			(pin power_in line
-				(at -25.4 106.68 270)
+				(at -30.48 -77.47 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -1042,8 +1063,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 58.42 86.36 180)
+				(at 58.42 7.62 180)
 				(length 5.08)
+				(hide yes)
 				(name "PA4"
 					(effects
 						(font
@@ -1074,7 +1096,7 @@
 				(alternate "USART2_CK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 83.82 180)
+				(at 5.08 -87.63 180)
 				(length 5.08)
 				(name "PA5"
 					(effects
@@ -1105,7 +1127,7 @@
 				(alternate "TIM9_CH2" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 81.28 180)
+				(at 5.08 -90.17 180)
 				(length 5.08)
 				(name "PA6"
 					(effects
@@ -1139,7 +1161,7 @@
 				(alternate "TIM3_CH1" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 78.74 180)
+				(at 5.08 -92.71 180)
 				(length 5.08)
 				(name "PA7"
 					(effects
@@ -1175,6 +1197,7 @@
 			(pin bidirectional line
 				(at 58.42 0 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC4"
 					(effects
 						(font
@@ -1201,6 +1224,7 @@
 			(pin bidirectional line
 				(at 58.42 -2.54 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC5"
 					(effects
 						(font
@@ -1229,8 +1253,9 @@
 				(alternate "SPDIFRX_IN3" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 53.34 180)
+				(at 58.42 39.37 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB0"
 					(effects
 						(font
@@ -1261,7 +1286,7 @@
 				(alternate "UART4_CTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 50.8 180)
+				(at 5.08 -21.59 180)
 				(length 5.08)
 				(name "PB1"
 					(effects
@@ -1289,8 +1314,9 @@
 				(alternate "TIM9_CH2" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 48.26 180)
+				(at 5.08 -114.3 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB2"
 					(effects
 						(font
@@ -1315,7 +1341,7 @@
 				(alternate "SPI3_MOSI" bidirectional line)
 			)
 			(pin power_in line
-				(at -22.86 106.68 270)
+				(at -30.48 -74.93 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -1333,7 +1359,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1354,6 +1380,7 @@
 			(pin bidirectional line
 				(at -58.42 -58.42 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF11"
 					(effects
 						(font
@@ -1381,6 +1408,7 @@
 			(pin bidirectional line
 				(at 58.42 -73.66 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE7"
 					(effects
 						(font
@@ -1404,6 +1432,7 @@
 			(pin bidirectional line
 				(at 58.42 -76.2 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE8"
 					(effects
 						(font
@@ -1425,6 +1454,7 @@
 			(pin bidirectional line
 				(at 58.42 -78.74 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE9"
 					(effects
 						(font
@@ -1447,6 +1477,7 @@
 			(pin bidirectional line
 				(at 58.42 -81.28 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE10"
 					(effects
 						(font
@@ -1467,7 +1498,7 @@
 				(alternate "UART7_CTS" bidirectional line)
 			)
 			(pin power_in line
-				(at -20.32 106.68 270)
+				(at -30.48 -72.39 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -1485,8 +1516,9 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 106.68 270)
+				(at -58.42 -83.82 0)
 				(length 5.08)
+				(hide yes)
 				(name "VDDLDO"
 					(effects
 						(font
@@ -1503,7 +1535,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1522,7 +1554,7 @@
 				)
 			)
 			(pin power_out line
-				(at -58.42 -63.5 0)
+				(at 5.08 -133.35 180)
 				(length 5.08)
 				(name "VCAP1"
 					(effects
@@ -1542,6 +1574,7 @@
 			(pin bidirectional line
 				(at -58.42 45.72 0)
 				(length 5.08)
+				(hide yes)
 				(name "PO1"
 					(effects
 						(font
@@ -1559,7 +1592,7 @@
 				(alternate "XSPIM_P1_NCS2" bidirectional line)
 			)
 			(pin power_in line
-				(at 17.78 106.68 270)
+				(at -30.48 -110.49 0)
 				(length 5.08)
 				(name "VDDXSPI1"
 					(effects
@@ -1577,7 +1610,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1598,6 +1631,7 @@
 			(pin bidirectional line
 				(at -58.42 60.96 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP4"
 					(effects
 						(font
@@ -1617,6 +1651,7 @@
 			(pin bidirectional line
 				(at -58.42 66.04 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP2"
 					(effects
 						(font
@@ -1636,6 +1671,7 @@
 			(pin bidirectional line
 				(at -58.42 63.5 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP3"
 					(effects
 						(font
@@ -1653,7 +1689,7 @@
 				(alternate "XSPIM_P1_IO3" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1672,7 +1708,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 106.68 270)
+				(at -30.48 -107.95 0)
 				(length 5.08)
 				(name "VDDXSPI1"
 					(effects
@@ -1692,6 +1728,7 @@
 			(pin bidirectional line
 				(at -58.42 38.1 0)
 				(length 5.08)
+				(hide yes)
 				(name "PO5"
 					(effects
 						(font
@@ -1711,6 +1748,7 @@
 			(pin bidirectional line
 				(at -58.42 40.64 0)
 				(length 5.08)
+				(hide yes)
 				(name "PO4"
 					(effects
 						(font
@@ -1730,6 +1768,7 @@
 			(pin bidirectional line
 				(at -58.42 58.42 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP5"
 					(effects
 						(font
@@ -1749,6 +1788,7 @@
 			(pin bidirectional line
 				(at -58.42 71.12 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP0"
 					(effects
 						(font
@@ -1766,7 +1806,7 @@
 				(alternate "XSPIM_P1_IO0" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1785,7 +1825,7 @@
 				)
 			)
 			(pin power_in line
-				(at 22.86 106.68 270)
+				(at -30.48 -105.41 0)
 				(length 5.08)
 				(name "VDDXSPI1"
 					(effects
@@ -1805,6 +1845,7 @@
 			(pin bidirectional line
 				(at -58.42 55.88 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP6"
 					(effects
 						(font
@@ -1824,6 +1865,7 @@
 			(pin bidirectional line
 				(at -58.42 43.18 0)
 				(length 5.08)
+				(hide yes)
 				(name "PO2"
 					(effects
 						(font
@@ -1843,6 +1885,7 @@
 			(pin bidirectional line
 				(at -58.42 53.34 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP7"
 					(effects
 						(font
@@ -1862,6 +1905,7 @@
 			(pin bidirectional line
 				(at -58.42 68.58 0)
 				(length 5.08)
+				(hide yes)
 				(name "PP1"
 					(effects
 						(font
@@ -1879,7 +1923,7 @@
 				(alternate "XSPIM_P1_IO1" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -1898,7 +1942,7 @@
 				)
 			)
 			(pin power_in line
-				(at 25.4 106.68 270)
+				(at -30.48 -102.87 0)
 				(length 5.08)
 				(name "VDDXSPI1"
 					(effects
@@ -1918,6 +1962,7 @@
 			(pin bidirectional line
 				(at -58.42 48.26 0)
 				(length 5.08)
+				(hide yes)
 				(name "PO0"
 					(effects
 						(font
@@ -1935,7 +1980,7 @@
 				(alternate "XSPIM_P1_NCS1" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 27.94 180)
+				(at 5.08 -106.68 180)
 				(length 5.08)
 				(name "PB10"
 					(effects
@@ -1963,7 +2008,7 @@
 				(alternate "USART3_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 25.4 180)
+				(at 5.08 -67.31 180)
 				(length 5.08)
 				(name "PB11"
 					(effects
@@ -1992,7 +2037,7 @@
 				(alternate "USART3_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 22.86 180)
+				(at 5.08 -109.22 180)
 				(length 5.08)
 				(name "PB12"
 					(effects
@@ -2021,8 +2066,9 @@
 				(alternate "USART3_CK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 20.32 180)
+				(at 58.42 24.13 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB13"
 					(effects
 						(font
@@ -2054,8 +2100,9 @@
 				(alternate "USART3_NSS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 17.78 180)
+				(at 58.42 21.59 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB14"
 					(effects
 						(font
@@ -2083,8 +2130,9 @@
 				(alternate "USART3_RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 15.24 180)
+				(at 58.42 19.05 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB15"
 					(effects
 						(font
@@ -2114,7 +2162,7 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin power_out line
-				(at -58.42 -66.04 0)
+				(at 5.08 -130.81 180)
 				(length 5.08)
 				(name "VCAP2"
 					(effects
@@ -2132,7 +2180,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -2151,8 +2199,9 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 106.68 270)
+				(at -58.42 -81.28 0)
 				(length 5.08)
+				(hide yes)
 				(name "VDDLDO"
 					(effects
 						(font
@@ -2169,7 +2218,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 106.68 270)
+				(at -30.48 -69.85 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -2187,7 +2236,7 @@
 				)
 			)
 			(pin power_in line
-				(at 27.94 106.68 270)
+				(at -30.48 -100.33 0)
 				(length 5.08)
 				(name "VDDXSPI2"
 					(effects
@@ -2205,7 +2254,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -2226,6 +2275,7 @@
 			(pin bidirectional line
 				(at -58.42 12.7 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN8"
 					(effects
 						(font
@@ -2247,6 +2297,7 @@
 			(pin bidirectional line
 				(at -58.42 22.86 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN4"
 					(effects
 						(font
@@ -2268,6 +2319,7 @@
 			(pin bidirectional line
 				(at -58.42 20.32 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN5"
 					(effects
 						(font
@@ -2287,7 +2339,7 @@
 				(alternate "XSPIM_P2_IO3" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -2306,7 +2358,7 @@
 				)
 			)
 			(pin power_in line
-				(at 30.48 106.68 270)
+				(at -30.48 -97.79 0)
 				(length 5.08)
 				(name "VDDXSPI2"
 					(effects
@@ -2326,6 +2378,7 @@
 			(pin bidirectional line
 				(at -58.42 15.24 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN7"
 					(effects
 						(font
@@ -2346,6 +2399,7 @@
 			(pin bidirectional line
 				(at -58.42 17.78 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN6"
 					(effects
 						(font
@@ -2366,6 +2420,7 @@
 			(pin bidirectional line
 				(at -58.42 10.16 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN9"
 					(effects
 						(font
@@ -2387,6 +2442,7 @@
 			(pin bidirectional line
 				(at -58.42 27.94 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN2"
 					(effects
 						(font
@@ -2406,7 +2462,7 @@
 				(alternate "XSPIM_P2_IO0" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -2425,7 +2481,7 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 106.68 270)
+				(at -30.48 -95.25 0)
 				(length 5.08)
 				(name "VDDXSPI2"
 					(effects
@@ -2445,6 +2501,7 @@
 			(pin bidirectional line
 				(at -58.42 7.62 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN10"
 					(effects
 						(font
@@ -2466,6 +2523,7 @@
 			(pin bidirectional line
 				(at -58.42 33.02 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN0"
 					(effects
 						(font
@@ -2486,6 +2544,7 @@
 			(pin bidirectional line
 				(at -58.42 5.08 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN11"
 					(effects
 						(font
@@ -2509,6 +2568,7 @@
 			(pin bidirectional line
 				(at -58.42 25.4 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN3"
 					(effects
 						(font
@@ -2528,7 +2588,7 @@
 				(alternate "XSPIM_P2_IO1" bidirectional line)
 			)
 			(pin power_in line
-				(at 35.56 106.68 270)
+				(at -30.48 -92.71 0)
 				(length 5.08)
 				(name "VDDXSPI2"
 					(effects
@@ -2548,6 +2608,7 @@
 			(pin bidirectional line
 				(at -58.42 30.48 0)
 				(length 5.08)
+				(hide yes)
 				(name "PN1"
 					(effects
 						(font
@@ -2568,6 +2629,7 @@
 			(pin bidirectional line
 				(at 58.42 -5.08 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC6"
 					(effects
 						(font
@@ -2594,6 +2656,7 @@
 			(pin bidirectional line
 				(at 58.42 -7.62 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC7"
 					(effects
 						(font
@@ -2621,6 +2684,7 @@
 			(pin bidirectional line
 				(at 58.42 -10.16 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC8"
 					(effects
 						(font
@@ -2644,7 +2708,7 @@
 				(alternate "UART5_RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 -12.7 180)
+				(at 5.08 -74.93 180)
 				(length 5.08)
 				(name "PC9"
 					(effects
@@ -2670,7 +2734,7 @@
 				(alternate "UART5_CTS" bidirectional line)
 			)
 			(pin power_in line
-				(at -15.24 106.68 270)
+				(at -30.48 -67.31 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -2688,7 +2752,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 58.42 76.2 180)
+				(at 5.08 -77.47 180)
 				(length 5.08)
 				(name "PA8"
 					(effects
@@ -2715,8 +2779,9 @@
 				(alternate "USB_OTG_FS_SOF" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 73.66 180)
+				(at 58.42 15.24 180)
 				(length 5.08)
+				(hide yes)
 				(name "PA9"
 					(effects
 						(font
@@ -2744,8 +2809,9 @@
 				(alternate "USART1_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 71.12 180)
+				(at 58.42 12.7 180)
 				(length 5.08)
+				(hide yes)
 				(name "PA10"
 					(effects
 						(font
@@ -2771,7 +2837,7 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 68.58 180)
+				(at 5.08 -13.97 180)
 				(length 5.08)
 				(name "PA11"
 					(effects
@@ -2802,7 +2868,7 @@
 				(alternate "USART1_NSS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 66.04 180)
+				(at 5.08 -16.51 180)
 				(length 5.08)
 				(name "PA12"
 					(effects
@@ -2831,7 +2897,7 @@
 				(alternate "USART1_RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 63.5 180)
+				(at 5.08 -31.75 180)
 				(length 5.08)
 				(name "PA13(JTMS"
 					(effects
@@ -2850,7 +2916,7 @@
 				(alternate "DEBUG_JTMS-SWDIO" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 60.96 180)
+				(at 5.08 -34.29 180)
 				(length 5.08)
 				(name "PA14(JTCK"
 					(effects
@@ -2869,7 +2935,7 @@
 				(alternate "DEBUG_JTCK-SWCLK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 58.42 180)
+				(at 5.08 -36.83 180)
 				(length 5.08)
 				(name "PA15(JTDI)"
 					(effects
@@ -2904,7 +2970,7 @@
 				(alternate "UART7_TX" bidirectional line)
 			)
 			(pin power_out line
-				(at -58.42 -68.58 0)
+				(at 5.08 -128.27 180)
 				(length 5.08)
 				(name "VCAP3"
 					(effects
@@ -2922,7 +2988,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -2941,8 +3007,9 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 106.68 270)
+				(at -58.42 -78.74 0)
 				(length 5.08)
+				(hide yes)
 				(name "VDDLDO"
 					(effects
 						(font
@@ -2959,7 +3026,7 @@
 				)
 			)
 			(pin power_in line
-				(at -12.7 106.68 270)
+				(at -30.48 -64.77 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -2977,8 +3044,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 58.42 -15.24 180)
+				(at 5.08 -119.38 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC10"
 					(effects
 						(font
@@ -3003,8 +3071,9 @@
 				(alternate "USART3_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 -17.78 180)
+				(at 5.08 -116.84 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC11"
 					(effects
 						(font
@@ -3032,6 +3101,7 @@
 			(pin bidirectional line
 				(at 58.42 -20.32 180)
 				(length 5.08)
+				(hide yes)
 				(name "PC12"
 					(effects
 						(font
@@ -3062,6 +3132,7 @@
 			(pin bidirectional line
 				(at 58.42 -33.02 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD0"
 					(effects
 						(font
@@ -3084,7 +3155,7 @@
 				(alternate "UART4_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 -35.56 180)
+				(at 5.08 -50.8 180)
 				(length 5.08)
 				(name "PD1"
 					(effects
@@ -3108,6 +3179,7 @@
 			(pin bidirectional line
 				(at 58.42 -38.1 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD2"
 					(effects
 						(font
@@ -3134,6 +3206,7 @@
 			(pin bidirectional line
 				(at 58.42 -83.82 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE11"
 					(effects
 						(font
@@ -3159,6 +3232,7 @@
 			(pin bidirectional line
 				(at 58.42 -86.36 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE12"
 					(effects
 						(font
@@ -3181,6 +3255,7 @@
 			(pin bidirectional line
 				(at 58.42 -88.9 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE13"
 					(effects
 						(font
@@ -3203,6 +3278,7 @@
 			(pin bidirectional line
 				(at 58.42 -91.44 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE14"
 					(effects
 						(font
@@ -3227,6 +3303,7 @@
 			(pin bidirectional line
 				(at 58.42 -93.98 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE15"
 					(effects
 						(font
@@ -3249,7 +3326,7 @@
 				(alternate "TIM1_BKIN" bidirectional line)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -3268,7 +3345,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 106.68 270)
+				(at -30.48 -62.23 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -3288,6 +3365,7 @@
 			(pin bidirectional line
 				(at 58.42 -40.64 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD3"
 					(effects
 						(font
@@ -3315,6 +3393,7 @@
 			(pin bidirectional line
 				(at 58.42 -43.18 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD4"
 					(effects
 						(font
@@ -3340,6 +3419,7 @@
 			(pin bidirectional line
 				(at -58.42 -20.32 0)
 				(length 5.08)
+				(hide yes)
 				(name "PG0"
 					(effects
 						(font
@@ -3360,6 +3440,7 @@
 			(pin bidirectional line
 				(at -58.42 -22.86 0)
 				(length 5.08)
+				(hide yes)
 				(name "PG1"
 					(effects
 						(font
@@ -3377,7 +3458,7 @@
 				(alternate "LTDC_R6" bidirectional line)
 			)
 			(pin power_in line
-				(at 0 106.68 270)
+				(at -30.48 -52.07 0)
 				(length 5.08)
 				(name "VDD50USB"
 					(effects
@@ -3395,7 +3476,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 106.68 270)
+				(at -30.48 -54.61 0)
 				(length 5.08)
 				(name "VDD33USB"
 					(effects
@@ -3413,7 +3494,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -58.42 -2.54 0)
+				(at -30.48 -29.21 0)
 				(length 5.08)
 				(name "PM12"
 					(effects
@@ -3433,7 +3514,7 @@
 				(alternate "USB_OTG_FS_DM" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -58.42 0 0)
+				(at -30.48 -26.67 0)
 				(length 5.08)
 				(name "PM11"
 					(effects
@@ -3457,6 +3538,7 @@
 			(pin bidirectional line
 				(at -58.42 -7.62 0)
 				(length 5.08)
+				(hide yes)
 				(name "PM14"
 					(effects
 						(font
@@ -3475,8 +3557,9 @@
 				(alternate "USB_OTG_FS_VBUS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -58.42 -5.08 0)
+				(at -30.48 -33.02 0)
 				(length 5.08)
+				(hide yes)
 				(name "PM13"
 					(effects
 						(font
@@ -3495,7 +3578,7 @@
 				(alternate "USB_OTG_FS_ID" bidirectional line)
 			)
 			(pin input line
-				(at -58.42 91.44 0)
+				(at -30.48 -13.97 0)
 				(length 5.08)
 				(name "BOOT0"
 					(effects
@@ -3515,6 +3598,7 @@
 			(pin bidirectional line
 				(at 58.42 -45.72 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD5"
 					(effects
 						(font
@@ -3541,6 +3625,7 @@
 			(pin bidirectional line
 				(at 58.42 -48.26 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD6"
 					(effects
 						(font
@@ -3571,6 +3656,7 @@
 			(pin bidirectional line
 				(at 58.42 -50.8 180)
 				(length 5.08)
+				(hide yes)
 				(name "PD7"
 					(effects
 						(font
@@ -3600,6 +3686,7 @@
 			(pin bidirectional line
 				(at -58.42 -25.4 0)
 				(length 5.08)
+				(hide yes)
 				(name "PG2"
 					(effects
 						(font
@@ -3617,7 +3704,7 @@
 				(alternate "LTDC_HSYNC" bidirectional line)
 			)
 			(pin power_in line
-				(at -7.62 106.68 270)
+				(at -30.48 -59.69 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -3637,6 +3724,7 @@
 			(pin bidirectional line
 				(at -58.42 -30.48 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF0"
 					(effects
 						(font
@@ -3656,7 +3744,7 @@
 				(alternate "LTDC_R2" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -58.42 -33.02 0)
+				(at 5.08 -69.85 180)
 				(length 5.08)
 				(name "PF1"
 					(effects
@@ -3678,6 +3766,7 @@
 			(pin bidirectional line
 				(at -58.42 -35.56 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF2"
 					(effects
 						(font
@@ -3700,6 +3789,7 @@
 			(pin bidirectional line
 				(at -58.42 -38.1 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF3"
 					(effects
 						(font
@@ -3722,6 +3812,7 @@
 			(pin bidirectional line
 				(at -58.42 -40.64 0)
 				(length 5.08)
+				(hide yes)
 				(name "PF4"
 					(effects
 						(font
@@ -3742,7 +3833,7 @@
 				(alternate "PSSI_D8" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 45.72 180)
+				(at 5.08 -40.64 180)
 				(length 5.08)
 				(name "PB3(JTDO"
 					(effects
@@ -3777,7 +3868,7 @@
 				(alternate "UART7_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 43.18 180)
+				(at 5.08 -43.18 180)
 				(length 5.08)
 				(name "PB4(NJTRST)"
 					(effects
@@ -3814,7 +3905,7 @@
 				(alternate "UART7_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 40.64 180)
+				(at 5.08 -24.13 180)
 				(length 5.08)
 				(name "PB5"
 					(effects
@@ -3850,7 +3941,7 @@
 				(alternate "UART5_RX" bidirectional line)
 			)
 			(pin power_out line
-				(at -58.42 -71.12 0)
+				(at 5.08 -125.73 180)
 				(length 5.08)
 				(name "VCAP4"
 					(effects
@@ -3868,7 +3959,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 -104.14 90)
+				(at -30.48 -123.19 0)
 				(length 5.08)
 				(hide yes)
 				(name "VSS"
@@ -3887,8 +3978,9 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 106.68 270)
+				(at -58.42 -76.2 0)
 				(length 5.08)
+				(hide yes)
 				(name "VDDLDO"
 					(effects
 						(font
@@ -3905,7 +3997,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 106.68 270)
+				(at -30.48 -57.15 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -3925,6 +4017,7 @@
 			(pin bidirectional line
 				(at 58.42 -55.88 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE0"
 					(effects
 						(font
@@ -3953,6 +4046,7 @@
 			(pin bidirectional line
 				(at 58.42 -58.42 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE1"
 					(effects
 						(font
@@ -3979,6 +4073,7 @@
 			(pin bidirectional line
 				(at 58.42 -60.96 180)
 				(length 5.08)
+				(hide yes)
 				(name "PE2"
 					(effects
 						(font
@@ -4005,8 +4100,9 @@
 				(alternate "TIM1_CH2N" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 38.1 180)
+				(at 58.42 35.56 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB6"
 					(effects
 						(font
@@ -4037,8 +4133,9 @@
 				(alternate "USART1_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 35.56 180)
+				(at 58.42 33.02 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB7"
 					(effects
 						(font
@@ -4069,8 +4166,9 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 33.02 180)
+				(at 58.42 30.48 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB8"
 					(effects
 						(font
@@ -4102,8 +4200,9 @@
 				(alternate "USART3_CK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 58.42 30.48 180)
+				(at 58.42 27.94 180)
 				(length 5.08)
+				(hide yes)
 				(name "PB9"
 					(effects
 						(font
