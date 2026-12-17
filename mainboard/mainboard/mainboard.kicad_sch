@@ -570,273 +570,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x04_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04_Socket"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x04_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.032)
-					(mid -0.5058 2.54)
-					(end 0 3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.588)
-					(mid -0.5058 -5.08)
-					(end 0 -4.572)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "DS1013-10SSIB1:DS1013-10SSIB1"
 			(pin_names
 				(offset 1.016)
@@ -1719,6 +1452,250 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MTSW-105-07-G-S-200:MTSW-105-07-G-S-200"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -8.12 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "MTSW-105-07-G-S-200"
+				(at -7.62 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "MTSW-105-07-G-S-200:SAMTEC_MTSW-105-07-G-S-200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "HEADER, 5 CONTACTS, 1 ROW, THROUGH HOLE, 2.54 MM; Connector Systems:Board-to-Board; Pitch Spacing:2.54mm; No. of Rows:1Rows; No. of Contacts:5Contacts; Contact Termination Type:Through Hole; Product Range:MTSW Series; Gender:Header RoHS Compliant: Yes"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Samtec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "MTSW10507GS200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/MTSW10507GS200/Samtec/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "MTSW-105-07-G-S-200_0_0"
+				(rectangle
+					(start -7.62 -7.62)
+					(end 7.62 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -12.7 5.08 0)
+					(length 5.08)
+					(name "01"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "01"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "02"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "02"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "03"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "03"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "04"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "04"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -5.08 0)
+					(length 5.08)
+					(name "05"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "05"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -8003,7 +7980,7 @@
 	)
 	(text "I2C on connectors"
 		(exclude_from_sim no)
-		(at 214.884 188.722 0)
+		(at 217.932 173.736 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8043,7 +8020,7 @@
 	)
 	(text "Used for programming the STM and other functions"
 		(exclude_from_sim no)
-		(at 211.074 120.396 0)
+		(at 216.154 101.346 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8063,7 +8040,7 @@
 	)
 	(text "SPI (maybe used in the future), can delete"
 		(exclude_from_sim no)
-		(at 42.418 235.204 0)
+		(at 49.53 286.258 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8113,7 +8090,7 @@
 	)
 	(text "UART and USART"
 		(exclude_from_sim no)
-		(at 213.106 162.052 0)
+		(at 217.932 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8183,7 +8160,7 @@
 	)
 	(text "Programmer\n"
 		(exclude_from_sim no)
-		(at 212.09 126.238 0)
+		(at 217.17 107.188 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8878,15 +8855,15 @@
 		(uuid "a6f8d4f0-2440-40ed-9ece-f66dc6a9c622")
 	)
 	(no_connect
-		(at 203.2 147.32)
+		(at 208.28 128.27)
 		(uuid "b1267e3b-0fd1-43ce-b647-6f633c727186")
 	)
 	(no_connect
-		(at 203.2 139.7)
+		(at 208.28 120.65)
 		(uuid "b32ba635-18cb-4b12-964b-1db5840d38e8")
 	)
 	(no_connect
-		(at 223.52 147.32)
+		(at 228.6 128.27)
 		(uuid "ee0256b8-d9f1-4edd-ba29-d2d335a2e431")
 	)
 	(no_connect
@@ -8899,6 +8876,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 179.07) (xy 205.74 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002f53ba-072b-49e8-a0f3-484b4e6ea8f7")
+	)
+	(wire
+		(pts
 			(xy 478.79 236.22) (xy 501.65 236.22)
 		)
 		(stroke
@@ -8906,16 +8893,6 @@
 			(type default)
 		)
 		(uuid "00d41956-f798-4df7-a5c3-2b946ecbfded")
-	)
-	(wire
-		(pts
-			(xy 204.47 193.04) (xy 214.63 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00f9c44b-dfac-43e5-b5ee-e5eb0ebca9ef")
 	)
 	(wire
 		(pts
@@ -8936,16 +8913,6 @@
 			(type default)
 		)
 		(uuid "020be4a6-dc95-482e-be63-e9b31ad9a55e")
-	)
-	(wire
-		(pts
-			(xy 31.75 241.3) (xy 45.72 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02544df3-78be-433d-ae10-b50af42ec561")
 	)
 	(wire
 		(pts
@@ -9016,6 +8983,16 @@
 			(type default)
 		)
 		(uuid "05f55ed2-57d0-46be-93b4-b9ff57bc10dc")
+	)
+	(wire
+		(pts
+			(xy 191.77 200.66) (xy 205.74 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075e942d-2859-48ba-8d93-8309fe91a8c8")
 	)
 	(wire
 		(pts
@@ -9139,6 +9116,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 158.75) (xy 205.74 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16fbbb59-e370-45ff-bc22-d59a638786f4")
+	)
+	(wire
+		(pts
 			(xy 492.76 349.25) (xy 492.76 353.06)
 		)
 		(stroke
@@ -9166,6 +9153,16 @@
 			(type default)
 		)
 		(uuid "197f380f-7c52-429c-a33d-e762e42f464c")
+	)
+	(wire
+		(pts
+			(xy 191.77 205.74) (xy 205.74 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b3ea2fd-2d68-4a89-b45a-7736f4c39064")
 	)
 	(wire
 		(pts
@@ -9229,13 +9226,23 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 144.78) (xy 236.22 144.78)
+			(xy 228.6 125.73) (xy 241.3 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "26331193-c402-48ec-b3c9-8891f7675676")
+	)
+	(wire
+		(pts
+			(xy 195.58 181.61) (xy 205.74 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27739aa7-4986-42ea-a5ac-0011cd52cb4f")
 	)
 	(wire
 		(pts
@@ -9246,16 +9253,6 @@
 			(type default)
 		)
 		(uuid "27a0ed54-3e0e-431b-ab00-9fcdc3ecca4f")
-	)
-	(wire
-		(pts
-			(xy 204.47 175.26) (xy 217.17 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2845db5c-7eda-4407-afa4-66b2cab4a321")
 	)
 	(wire
 		(pts
@@ -9319,16 +9316,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 198.12) (xy 214.63 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ba89b0b-de6b-48fb-b712-3b7974b95858")
-	)
-	(wire
-		(pts
 			(xy 549.91 140.97) (xy 557.53 140.97)
 		)
 		(stroke
@@ -9336,16 +9323,6 @@
 			(type default)
 		)
 		(uuid "2bff824b-045b-4f45-b286-785b48300404")
-	)
-	(wire
-		(pts
-			(xy 204.47 177.8) (xy 217.17 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ce36256-8638-49a7-b2a8-a887cf6ab55c")
 	)
 	(wire
 		(pts
@@ -9379,16 +9356,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 170.18) (xy 217.17 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3060fafe-585f-47b5-822e-27a8b73fdbdb")
-	)
-	(wire
-		(pts
 			(xy 95.25 55.88) (xy 99.06 55.88)
 		)
 		(stroke
@@ -9396,6 +9363,16 @@
 			(type default)
 		)
 		(uuid "31d31c46-daf1-4113-b6ae-aa034aae51b1")
+	)
+	(wire
+		(pts
+			(xy 24.13 298.45) (xy 38.1 298.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3234e740-d86c-4393-bc62-84b7340fc94d")
 	)
 	(wire
 		(pts
@@ -9539,6 +9516,16 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 295.91) (xy 38.1 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43cab3e4-d4cc-4af5-b442-f8be91e0a7fa")
+	)
+	(wire
+		(pts
 			(xy 486.41 325.12) (xy 500.38 325.12)
 		)
 		(stroke
@@ -9556,16 +9543,6 @@
 			(type default)
 		)
 		(uuid "446b94da-4401-4bc1-a015-212704042789")
-	)
-	(wire
-		(pts
-			(xy 204.47 200.66) (xy 214.63 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44f4e207-8a89-49b5-b56f-065c361f6758")
 	)
 	(wire
 		(pts
@@ -9609,16 +9586,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 246.38) (xy 45.72 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cb7938f-d156-4394-86b5-bc42bd162326")
-	)
-	(wire
-		(pts
 			(xy 85.09 233.68) (xy 85.09 236.22)
 		)
 		(stroke
@@ -9656,6 +9623,16 @@
 			(type default)
 		)
 		(uuid "510c8da5-9d7c-4e76-b933-d47c0e0d3ec7")
+	)
+	(wire
+		(pts
+			(xy 191.77 203.2) (xy 205.74 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5268b20f-31c4-408f-9fe1-2cf9c4e5031a")
 	)
 	(wire
 		(pts
@@ -9709,7 +9686,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 138.43) (xy 223.52 139.7)
+			(xy 229.87 119.38) (xy 228.6 120.65)
 		)
 		(stroke
 			(width 0)
@@ -9779,7 +9756,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 144.78) (xy 203.2 144.78)
+			(xy 190.5 125.73) (xy 208.28 125.73)
 		)
 		(stroke
 			(width 0)
@@ -9789,23 +9766,13 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 205.74) (xy 218.44 205.74)
+			(xy 195.58 186.69) (xy 205.74 186.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62928735-bcff-4ddf-88f1-a7454202714f")
-	)
-	(wire
-		(pts
-			(xy 204.47 208.28) (xy 218.44 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "632e99d0-862b-4265-8ea3-c986bf688df5")
+		(uuid "61ea6f56-5636-4e06-8a82-14ebb44a80e2")
 	)
 	(wire
 		(pts
@@ -9829,6 +9796,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 153.67) (xy 205.74 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64fcaa1b-4cc7-4d90-b012-771d17b520ff")
+	)
+	(wire
+		(pts
 			(xy 60.96 341.63) (xy 73.66 341.63)
 		)
 		(stroke
@@ -9839,7 +9816,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 135.89) (xy 223.52 137.16)
+			(xy 229.87 116.84) (xy 228.6 118.11)
 		)
 		(stroke
 			(width 0)
@@ -9866,6 +9843,16 @@
 			(type default)
 		)
 		(uuid "683fbd9f-fb27-4a03-b422-9c47d6185535")
+	)
+	(wire
+		(pts
+			(xy 195.58 184.15) (xy 205.74 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688e9ed8-2eb6-4927-a8c2-8f18ff0ef3d3")
 	)
 	(wire
 		(pts
@@ -10079,7 +10066,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 137.16) (xy 190.5 135.89)
+			(xy 195.58 118.11) (xy 195.58 116.84)
 		)
 		(stroke
 			(width 0)
@@ -10219,7 +10206,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 137.16) (xy 190.5 137.16)
+			(xy 208.28 118.11) (xy 195.58 118.11)
 		)
 		(stroke
 			(width 0)
@@ -10269,6 +10256,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 208.28) (xy 205.74 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94ea1cac-d7cc-4302-b1ab-28fd5f10be61")
+	)
+	(wire
+		(pts
 			(xy 410.21 337.82) (xy 424.18 337.82)
 		)
 		(stroke
@@ -10286,6 +10283,16 @@
 			(type default)
 		)
 		(uuid "97a6dac8-8c90-4659-ab5e-10ff8318f371")
+	)
+	(wire
+		(pts
+			(xy 24.13 303.53) (xy 38.1 303.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "993c5248-8b59-4286-89df-fe6050c2c61b")
 	)
 	(wire
 		(pts
@@ -10476,16 +10483,6 @@
 			(type default)
 		)
 		(uuid "a9271f86-cf17-4313-8b33-194ffe8a16aa")
-	)
-	(wire
-		(pts
-			(xy 204.47 195.58) (xy 214.63 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9a903cf-2591-4099-a479-37c920c5c6f7")
 	)
 	(wire
 		(pts
@@ -10739,16 +10736,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 213.36) (xy 218.44 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1facdf2-674c-4bb6-80e0-6cd49a89bca2")
-	)
-	(wire
-		(pts
 			(xy 346.71 116.84) (xy 354.33 116.84)
 		)
 		(stroke
@@ -10846,16 +10833,6 @@
 			(type default)
 		)
 		(uuid "c989b579-8a90-4baf-8976-2405e92e58c3")
-	)
-	(wire
-		(pts
-			(xy 31.75 248.92) (xy 45.72 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9ba600a-52af-420b-8df5-ceb6bb2d5ad2")
 	)
 	(wire
 		(pts
@@ -10999,6 +10976,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 151.13) (xy 205.74 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd6a27b4-1821-4a79-be8a-987a4fb57a0e")
+	)
+	(wire
+		(pts
 			(xy 466.09 306.07) (xy 494.03 306.07)
 		)
 		(stroke
@@ -11079,23 +11066,13 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 243.84) (xy 45.72 243.84)
+			(xy 24.13 300.99) (xy 38.1 300.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e98df8dc-aee9-4929-a2e3-932f436fd1d6")
-	)
-	(wire
-		(pts
-			(xy 204.47 172.72) (xy 217.17 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb105928-2e29-4d02-aa59-b36010450c9f")
+		(uuid "eac4bbe7-fc2d-42b6-b1ba-4bbf4a6b072e")
 	)
 	(wire
 		(pts
@@ -11139,13 +11116,13 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 210.82) (xy 218.44 210.82)
+			(xy 193.04 156.21) (xy 205.74 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f1d39fa7-8d94-4a81-ab6d-e517cafecabf")
+		(uuid "efb0f425-4658-4a83-9270-a65744f2ab7b")
 	)
 	(wire
 		(pts
@@ -17669,15 +17646,15 @@
 		)
 		(uuid "10326da7-78bd-49b4-9e8c-ac027ca0592b")
 	)
-	(label "I2S6_WS"
-		(at 204.47 213.36 0)
+	(label "I2C3_SDA"
+		(at 195.58 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "12a8b9de-499d-49f1-b59b-e7e27109c4af")
+		(uuid "179dd15f-2f39-40b6-bb92-ce2c1aa61bf8")
 	)
 	(label "VCAP1"
 		(at 120.65 269.24 0)
@@ -17719,6 +17696,16 @@
 		)
 		(uuid "1fd6b667-4353-41ad-a2ae-ba7e1fdb4f94")
 	)
+	(label "I2C2_SCL"
+		(at 195.58 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2025feec-90b8-4334-89ea-0af7a871a636")
+	)
 	(label "FDCAN5_TX"
 		(at 337.82 307.34 0)
 		(effects
@@ -17728,16 +17715,6 @@
 			(justify left bottom)
 		)
 		(uuid "221d1aa0-2a93-4d1d-82ff-4f12ca683e68")
-	)
-	(label "UART4_TX"
-		(at 204.47 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23f7800a-7fe3-404a-b2b1-b12c53984302")
 	)
 	(label "D+"
 		(at 73.66 162.56 0)
@@ -17750,7 +17727,7 @@
 		(uuid "246a49e5-581c-48b6-a5fa-31dd8e2d6978")
 	)
 	(label "DEBUG_JTMS-SWCLK"
-		(at 224.79 135.89 0)
+		(at 229.87 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17789,6 +17766,16 @@
 		)
 		(uuid "276e04e3-13b4-42b8-a5b8-d165956ee0d8")
 	)
+	(label "USART_2_TX"
+		(at 193.04 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "283871ac-cd8a-4ded-b098-de601640b563")
+	)
 	(label "CAN2+"
 		(at 565.15 148.59 0)
 		(effects
@@ -17819,6 +17806,16 @@
 		)
 		(uuid "3296f3c9-59a6-4429-ad6c-5ba6817de8d5")
 	)
+	(label "UART4_TX"
+		(at 193.04 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "334fc4e9-380a-4700-94a4-80c683f22264")
+	)
 	(label "FDCAN2_RX"
 		(at 120.65 160.02 0)
 		(effects
@@ -17839,25 +17836,15 @@
 		)
 		(uuid "3b28943c-d6b6-4919-a66c-d0f25dd4db2c")
 	)
-	(label "SPI2_NSS"
-		(at 31.75 241.3 0)
+	(label "SPI2_SCK"
+		(at 24.13 298.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3c0a767c-e170-4ab6-a1e6-ebbbe1b33ea9")
-	)
-	(label "I2C3_SCL"
-		(at 204.47 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ddc9226-7c8d-4069-af66-eca4d63037a2")
+		(uuid "3b62147b-ec32-4225-8f75-dafca98f2c7a")
 	)
 	(label "FDCAN4_TX"
 		(at 332.74 238.76 0)
@@ -17868,16 +17855,6 @@
 			(justify left bottom)
 		)
 		(uuid "45519541-b1be-4583-ad51-9e7e6ad39005")
-	)
-	(label "I2S6_SDI"
-		(at 204.47 210.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "481f69b2-bbe4-4c1c-8ff2-f85a759a64a5")
 	)
 	(label "VCAP4"
 		(at 120.65 261.62 0)
@@ -17898,16 +17875,6 @@
 			(justify left bottom)
 		)
 		(uuid "4e4223c6-d291-425c-8232-ca1daa9ec005")
-	)
-	(label "SPI2_SCK"
-		(at 31.75 243.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "50e37d4b-472e-4435-a161-e219e395a50d")
 	)
 	(label "USART_2_TX"
 		(at 120.65 193.04 0)
@@ -18049,6 +18016,16 @@
 		)
 		(uuid "6a33323e-a8f5-4fba-90f4-f5d516129c86")
 	)
+	(label "I2S6_WS"
+		(at 191.77 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "71dc9518-565a-4494-b5d8-e3d17fbc9ef9")
+	)
 	(label "OSC_IN"
 		(at 30.48 171.45 180)
 		(effects
@@ -18059,16 +18036,6 @@
 		)
 		(uuid "727f2abc-993c-4c7f-a685-f0e5558fe98a")
 	)
-	(label "UART4_RX"
-		(at 204.47 175.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "73f420ae-0767-46ed-8c48-eedab878d7f6")
-	)
 	(label "CAN1+"
 		(at 375.92 161.29 0)
 		(effects
@@ -18078,16 +18045,6 @@
 			(justify left bottom)
 		)
 		(uuid "73f47b0d-052d-436e-b4ae-a6ddcbf580de")
-	)
-	(label "SPI2_MOSI"
-		(at 31.75 248.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "757838cd-06e5-4204-9a67-889ca49b5626")
 	)
 	(label "CAN1+"
 		(at 563.88 361.95 0)
@@ -18129,16 +18086,6 @@
 		)
 		(uuid "76b7022d-5bf4-49d3-8b65-5133b33cb992")
 	)
-	(label "USART_2_RX"
-		(at 204.47 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "76fe65d5-a587-4392-b865-b151978116ea")
-	)
 	(label "FDCAN3_TX"
 		(at 403.86 81.28 0)
 		(effects
@@ -18160,7 +18107,7 @@
 		(uuid "78c7fbb7-6350-4de6-b918-42ea52aaf2b8")
 	)
 	(label "DEBUG_JTMS-SWDIO"
-		(at 224.79 138.43 0)
+		(at 229.87 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18168,16 +18115,6 @@
 			(justify left bottom)
 		)
 		(uuid "7a048ec9-4f08-4b44-939e-d7bdd9cd3b21")
-	)
-	(label "I2C3_SDA"
-		(at 204.47 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7adc2d63-36f3-4e88-a71a-58133b8747a6")
 	)
 	(label "CAN1+"
 		(at 388.62 161.29 0)
@@ -18188,16 +18125,6 @@
 			(justify left bottom)
 		)
 		(uuid "7def02a6-c4ea-4201-bf5b-bc59d98a8868")
-	)
-	(label "I2C2_SCL"
-		(at 204.47 198.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e6a69f9-3d9c-4e53-8afa-47dad31d8b6e")
 	)
 	(label "FDCAN6_TX"
 		(at 444.5 332.74 0)
@@ -18219,6 +18146,16 @@
 		)
 		(uuid "7f73516c-4514-4720-bc64-3030f811edf4")
 	)
+	(label "SPI2_MOSI"
+		(at 24.13 303.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fb2f9aa-fe40-4158-b065-da96ed34291c")
+	)
 	(label "VCAP3"
 		(at 120.65 264.16 0)
 		(effects
@@ -18229,6 +18166,16 @@
 		)
 		(uuid "809c7ce6-b056-4855-9197-b4f097022d64")
 	)
+	(label "I2C3_SCL"
+		(at 195.58 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "852de7d9-ce48-4edf-b600-e7b633afe775")
+	)
 	(label "CAN1-"
 		(at 537.21 224.79 0)
 		(effects
@@ -18238,6 +18185,16 @@
 			(justify left bottom)
 		)
 		(uuid "883a3d1d-a3e9-4a67-b4d8-ea87fee3c957")
+	)
+	(label "SPI2_NSS"
+		(at 24.13 295.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dd07a68-1571-4dc0-8216-1fb51baa57cc")
 	)
 	(label "FDCAN3_TX"
 		(at 514.35 91.44 0)
@@ -18269,16 +18226,6 @@
 		)
 		(uuid "93ff54dd-65ae-40b7-afcb-2ae085ec8f9b")
 	)
-	(label "SPI2_MISO"
-		(at 31.75 246.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "944dc856-bd19-43fe-a754-be5ddb545264")
-	)
 	(label "FDCAN5_RX"
 		(at 407.67 308.61 0)
 		(effects
@@ -18288,16 +18235,6 @@
 			(justify left bottom)
 		)
 		(uuid "94682f45-2ffe-43a6-ad26-7ec475972cf0")
-	)
-	(label "I2S6_CK"
-		(at 204.47 208.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "952bddb3-d173-40c3-b78f-f1faea1b5e1f")
 	)
 	(label "FDCAN2_TX"
 		(at 120.65 157.48 0)
@@ -18379,16 +18316,6 @@
 		)
 		(uuid "a79d8b3a-8e68-4a25-9839-859f61a765bb")
 	)
-	(label "USART_2_TX"
-		(at 204.47 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a84a43d0-432c-4614-8758-b170008b4e38")
-	)
 	(label "FDCAN6_RX"
 		(at 486.41 325.12 0)
 		(effects
@@ -18439,6 +18366,16 @@
 		)
 		(uuid "abca04fe-82e7-415f-8d7d-c51f41857490")
 	)
+	(label "I2S6_SDI"
+		(at 191.77 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae864869-b769-4b2a-9c88-4e602d3d2c55")
+	)
 	(label "CAN2+"
 		(at 561.34 90.17 0)
 		(effects
@@ -18459,15 +18396,15 @@
 		)
 		(uuid "b0acbed9-bf1a-421a-be4a-ae531f868ce0")
 	)
-	(label "I2C2_SDA"
-		(at 204.47 200.66 0)
+	(label "I2S6_SDO"
+		(at 191.77 200.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b2c7246f-3aea-40c0-8881-dc1a65e27afc")
+		(uuid "b46dea5e-5d80-4b87-94ec-0828ddb7e25f")
 	)
 	(label "CAN1-"
 		(at 537.21 283.21 0)
@@ -18509,6 +18446,26 @@
 		)
 		(uuid "bc565eee-c7e7-439d-8350-58aa73f2b7ec")
 	)
+	(label "SPI2_MISO"
+		(at 24.13 300.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf112548-f26f-44ec-b66d-0d6124400183")
+	)
+	(label "USART_2_RX"
+		(at 193.04 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf7ad59b-ebed-4155-be4d-f1bef2f2c19b")
+	)
 	(label "FDCAN5_RX"
 		(at 337.82 304.8 0)
 		(effects
@@ -18518,6 +18475,26 @@
 			(justify left bottom)
 		)
 		(uuid "c3d49309-a74c-4d09-b529-f089658f1881")
+	)
+	(label "I2C2_SDA"
+		(at 195.58 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4d5850b-1cd3-4d32-8ffa-cc77ca522e4e")
+	)
+	(label "I2S6_CK"
+		(at 191.77 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5c476f4-235f-4ba1-8cb8-1665d4290823")
 	)
 	(label "CAN1-"
 		(at 548.64 361.95 0)
@@ -18599,6 +18576,16 @@
 		)
 		(uuid "d450f03f-0823-445c-ab50-a4aa8fff4a5d")
 	)
+	(label "UART4_RX"
+		(at 193.04 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d49eca37-81ba-40ad-9a09-53f7a33a1f63")
+	)
 	(label "SPI2_NSS"
 		(at 120.65 245.11 0)
 		(effects
@@ -18608,16 +18595,6 @@
 			(justify left bottom)
 		)
 		(uuid "d904ac0f-3a2d-4eb8-9ebe-0386df52e8e0")
-	)
-	(label "I2S6_SDO"
-		(at 204.47 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d9d596ca-935b-47ce-8910-d3fcca520053")
 	)
 	(label "VCAP2"
 		(at 120.65 266.7 0)
@@ -18730,7 +18707,7 @@
 		(uuid "f3edc4a6-dadb-43c6-aebd-d81368467e53")
 	)
 	(label "NRST"
-		(at 190.5 135.89 0)
+		(at 195.58 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19494,7 +19471,7 @@
 	)
 	(symbol
 		(lib_id "DS1013-10SSIB1:DS1013-10SSIB1")
-		(at 213.36 142.24 0)
+		(at 218.44 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19505,7 +19482,7 @@
 		(fields_autoplaced yes)
 		(uuid "065a3dab-cebd-4e00-9ae3-8543af881efb")
 		(property "Reference" "J5"
-			(at 213.36 129.54 0)
+			(at 218.44 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19515,7 +19492,7 @@
 			)
 		)
 		(property "Value" "DS1013-10SSIB1"
-			(at 213.36 132.08 0)
+			(at 218.44 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19525,7 +19502,7 @@
 			)
 		)
 		(property "Footprint" "SemuBot_connector:CONNFLY_DS1013-10SSIB1"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19537,7 +19514,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19548,7 +19525,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19559,7 +19536,7 @@
 			)
 		)
 		(property "MF" "Connfly"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19571,7 +19548,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "9.3mm"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19583,7 +19560,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19595,7 +19572,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19607,7 +19584,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/DS1013-10SSIB1/Connfly/view-part/?ref=eda"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19619,7 +19596,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19631,7 +19608,7 @@
 			)
 		)
 		(property "PARTREV" "G"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19643,7 +19620,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DS1013-10SSIB1/Connfly/view-part/?ref=snap"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19655,7 +19632,7 @@
 			)
 		)
 		(property "MP" "DS1013-10SSIB1"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19667,7 +19644,7 @@
 			)
 		)
 		(property "Description_1" "Socket; IDC; male; PIN: 10; straight; THT; gold plated; 2.54mm"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19679,7 +19656,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19691,7 +19668,7 @@
 			)
 		)
 		(property "MANUFACTURER" "CONNFLY"
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19703,7 +19680,7 @@
 			)
 		)
 		(property "HEIGHT" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19714,7 +19691,7 @@
 			)
 		)
 		(property "MANUFACTURER_NAME" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19725,7 +19702,7 @@
 			)
 		)
 		(property "MANUFACTURER_PART_NUMBER" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19736,7 +19713,7 @@
 			)
 		)
 		(property "MOUSER_PART_NUMBER" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19747,7 +19724,7 @@
 			)
 		)
 		(property "MOUSER_PRICE-STOCK" ""
-			(at 213.36 142.24 0)
+			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21124,7 +21101,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 142.24 270)
+		(at 208.28 123.19 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21135,7 +21112,7 @@
 		(fields_autoplaced yes)
 		(uuid "11114358-0c13-43fe-88d0-b047e03cd78f")
 		(property "Reference" "#PWR026"
-			(at 196.85 142.24 0)
+			(at 201.93 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21146,7 +21123,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 199.39 142.2399 90)
+			(at 204.47 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21157,7 +21134,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 142.24 0)
+			(at 208.28 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21168,7 +21145,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 142.24 0)
+			(at 208.28 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21179,7 +21156,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 142.24 0)
+			(at 208.28 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22853,7 +22830,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 236.22 144.78 0)
+		(at 241.3 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22863,7 +22840,7 @@
 		(dnp no)
 		(uuid "21ffa078-645f-4ddc-93c4-f39372787bbf")
 		(property "Reference" "#PWR029"
-			(at 236.22 148.59 0)
+			(at 241.3 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22874,7 +22851,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 236.22 139.7 0)
+			(at 241.3 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22884,7 +22861,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 144.78 0)
+			(at 241.3 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22895,7 +22872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 144.78 0)
+			(at 241.3 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22906,7 +22883,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 236.22 144.78 0)
+			(at 241.3 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23329,6 +23306,172 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MTSW-105-07-G-S-200:MTSW-105-07-G-S-200")
+		(at 218.44 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30c00ae1-8fa3-4974-9b81-05493c0de072")
+		(property "Reference" "J14"
+			(at 227.33 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MTSW-105-07-G-S-200"
+			(at 227.33 185.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MTSW-105-07-G-S-200:SAMTEC_MTSW-105-07-G-S-200"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "HEADER, 5 CONTACTS, 1 ROW, THROUGH HOLE, 2.54 MM; Connector Systems:Board-to-Board; Pitch Spacing:2.54mm; No. of Rows:1Rows; No. of Contacts:5Contacts; Contact Termination Type:Through Hole; Product Range:MTSW Series; Gender:Header RoHS Compliant: Yes"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "MTSW10507GS200"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MTSW10507GS200/Samtec/view-part/"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 218.44 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "02"
+			(uuid "857a1369-ed29-45fe-b136-6739f44813e7")
+		)
+		(pin "01"
+			(uuid "f9ef4b0f-ead3-4368-a347-1da90c5926cb")
+		)
+		(pin "05"
+			(uuid "bfe334cc-476a-4992-95c4-94070a6f591f")
+		)
+		(pin "04"
+			(uuid "65f9e3ad-c2d7-45b2-bd28-bbb23831fe67")
+		)
+		(pin "03"
+			(uuid "a58c498c-e231-4b61-a082-b8cbdc160438")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -24247,6 +24390,160 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 205.74 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3deca7fa-4d7c-41fb-9321-7aa16da201ed")
+		(property "Reference" "#PWR074"
+			(at 205.74 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "400e6f03-4e08-453d-8fe7-fdbc94b42847")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 306.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e13d98c-2a69-4f7d-9c9e-9e434d86d606")
+		(property "Reference" "#PWR076"
+			(at 38.1 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 309.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 306.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0adda19e-10ff-4f35-b1c4-4f1f9e2c5799")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Protection:PRTR5V0U2X")
 		(at 433.07 335.28 0)
 		(unit 1)
@@ -24382,6 +24679,172 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MTSW-105-07-G-S-200:MTSW-105-07-G-S-200")
+		(at 218.44 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43d5c65f-5636-4231-9dc2-c0a483580630")
+		(property "Reference" "J4"
+			(at 227.33 204.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MTSW-105-07-G-S-200"
+			(at 227.33 207.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MTSW-105-07-G-S-200:SAMTEC_MTSW-105-07-G-S-200"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "HEADER, 5 CONTACTS, 1 ROW, THROUGH HOLE, 2.54 MM; Connector Systems:Board-to-Board; Pitch Spacing:2.54mm; No. of Rows:1Rows; No. of Contacts:5Contacts; Contact Termination Type:Through Hole; Product Range:MTSW Series; Gender:Header RoHS Compliant: Yes"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "MTSW10507GS200"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MTSW10507GS200/Samtec/view-part/"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 218.44 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "02"
+			(uuid "1aca3519-bbf9-45d3-81f6-b66266570ffb")
+		)
+		(pin "01"
+			(uuid "9d1533cf-5988-4309-b44f-c1635459b93a")
+		)
+		(pin "05"
+			(uuid "68e28bec-187e-4e75-92fd-4c26896b96f7")
+		)
+		(pin "04"
+			(uuid "5ae89e0e-471d-429c-b36a-b8071865a3d7")
+		)
+		(pin "03"
+			(uuid "544e1817-9696-450f-89e9-e76faee51d24")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -25400,7 +25863,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 142.24 90)
+		(at 228.6 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25411,7 +25874,7 @@
 		(fields_autoplaced yes)
 		(uuid "513e5dc5-bf15-42c0-994c-c86410665438")
 		(property "Reference" "#PWR027"
-			(at 229.87 142.24 0)
+			(at 234.95 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25422,7 +25885,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 142.2399 90)
+			(at 232.41 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25433,7 +25896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 142.24 0)
+			(at 228.6 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25444,7 +25907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 142.24 0)
+			(at 228.6 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25455,7 +25918,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 142.24 0)
+			(at 228.6 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25472,94 +25935,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 223.52 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52e52cd3-b873-4565-a6ae-a3c87b79dc17")
-		(property "Reference" "J11"
-			(at 224.79 208.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 224.79 210.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Samtec_HPM_THT:Samtec_HPM-04-05-x-S_Straight_1x04_Pitch5.08mm"
-			(at 223.52 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 223.52 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e202d860-b7c7-433d-b2e5-3554d02f5368")
-		)
-		(pin "2"
-			(uuid "d155eb3b-6071-4788-b6ca-f2ebd8f508ed")
-		)
-		(pin "1"
-			(uuid "30d6d9a0-2ea6-42c4-9ea0-eae23bcd75b7")
-		)
-		(pin "4"
-			(uuid "e5c02bb0-07d4-4d24-9dd4-4f7a068a4fc5")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -25908,6 +26283,172 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MTSW-105-07-G-S-200:MTSW-105-07-G-S-200")
+		(at 218.44 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "595878ef-4747-4d42-a985-d80bdb1e01e4")
+		(property "Reference" "J17"
+			(at 227.33 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MTSW-105-07-G-S-200"
+			(at 227.33 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MTSW-105-07-G-S-200:SAMTEC_MTSW-105-07-G-S-200"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "HEADER, 5 CONTACTS, 1 ROW, THROUGH HOLE, 2.54 MM; Connector Systems:Board-to-Board; Pitch Spacing:2.54mm; No. of Rows:1Rows; No. of Contacts:5Contacts; Contact Termination Type:Through Hole; Product Range:MTSW Series; Gender:Header RoHS Compliant: Yes"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Samtec"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "MTSW10507GS200"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "R"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MTSW10507GS200/Samtec/view-part/"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 218.44 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "02"
+			(uuid "89c4308b-fc38-4ce0-b14e-f575c06d4241")
+		)
+		(pin "01"
+			(uuid "baba7730-3fc0-4585-88ee-694841648e1c")
+		)
+		(pin "05"
+			(uuid "1768c02a-9f62-4cbd-bc86-05424ea1e54b")
+		)
+		(pin "04"
+			(uuid "ceebbbe0-199a-4d65-b4dd-4d177a4e3b45")
+		)
+		(pin "03"
+			(uuid "7468c7a4-f09c-4f03-b8a2-75af1823509a")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -27231,8 +27772,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 222.25 172.72 0)
+		(lib_id "MTSW-105-07-G-S-200:MTSW-105-07-G-S-200")
+		(at 50.8 300.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27241,9 +27782,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6e82f077-c11b-4b30-a7b6-ae090f0e6c25")
-		(property "Reference" "J7"
-			(at 223.52 172.7199 0)
+		(uuid "6e70eff7-28e8-4d31-b580-fe79ac8ad886")
+		(property "Reference" "J18"
+			(at 59.69 299.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27253,8 +27794,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 223.52 175.2599 0)
+		(property "Value" "MTSW-105-07-G-S-200"
+			(at 59.69 302.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27264,8 +27805,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Samtec_HPM_THT:Samtec_HPM-04-05-x-S_Straight_1x04_Pitch5.08mm"
-			(at 222.25 172.72 0)
+		(property "Footprint" "MTSW-105-07-G-S-200:SAMTEC_MTSW-105-07-G-S-200"
+			(at 50.8 300.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27273,10 +27814,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
-			(at 222.25 172.72 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 50.8 300.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27284,10 +27826,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 222.25 172.72 0)
+		(property "Description" "HEADER, 5 CONTACTS, 1 ROW, THROUGH HOLE, 2.54 MM; Connector Systems:Board-to-Board; Pitch Spacing:2.54mm; No. of Rows:1Rows; No. of Contacts:5Contacts; Contact Termination Type:Through Hole; Product Range:MTSW Series; Gender:Header RoHS Compliant: Yes"
+			(at 50.8 300.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27295,24 +27838,100 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(pin "3"
-			(uuid "74f8d558-47c1-45b5-a11a-ff9720919b0f")
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MTSW10507GS200_Samtec.pdf"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "2"
-			(uuid "aeef5ba3-013b-4f18-9b6c-e5a52b3e6b43")
+		(property "MANUFACTURER" "Samtec"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "1"
-			(uuid "a1a78574-fd5b-4971-8c28-a0383b3679c5")
+		(property "MPN" "MTSW10507GS200"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "4"
-			(uuid "dfd3824b-435a-4796-b710-299ab5b04315")
+		(property "PARTREV" "R"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MTSW10507GS200/Samtec/view-part/"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 50.8 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "02"
+			(uuid "65a6223c-a1bc-4660-b2fe-64c7838e75c3")
+		)
+		(pin "01"
+			(uuid "845b9b60-4bf3-4819-932d-7fb447081927")
+		)
+		(pin "05"
+			(uuid "3fe40254-a389-405b-81ae-6b1f77d4061d")
+		)
+		(pin "04"
+			(uuid "9d763444-7f22-4610-8f3d-bf71f63b498b")
+		)
+		(pin "03"
+			(uuid "c778ac82-57f0-48c7-9e8a-3361abb4800f")
 		)
 		(instances
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "J7")
+					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -29073,7 +29692,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 185.42 144.78 0)
+		(at 190.5 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29084,7 +29703,7 @@
 		(fields_autoplaced yes)
 		(uuid "79290939-6cf2-4fd9-b9bb-c5952fea798b")
 		(property "Reference" "#PWR028"
-			(at 185.42 148.59 0)
+			(at 190.5 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29095,7 +29714,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 185.42 139.7 0)
+			(at 190.5 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29105,7 +29724,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 144.78 0)
+			(at 190.5 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29116,7 +29735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 144.78 0)
+			(at 190.5 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29127,7 +29746,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 185.42 144.78 0)
+			(at 190.5 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31800,6 +32419,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 205.74 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2f94783-63ee-4078-8642-6f84961b9ba2")
+		(property "Reference" "#PWR073"
+			(at 205.74 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "598ef1ee-2e5a-4dcb-8b5c-b7617d0b3b4b")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 57.15 171.45 270)
 		(unit 1)
@@ -32944,94 +33640,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 219.71 195.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bd0c3f9e-6dbb-4efd-aa22-2d48e24e93a6")
-		(property "Reference" "J10"
-			(at 220.98 195.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 220.98 198.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Samtec_HPM_THT:Samtec_HPM-04-05-x-S_Straight_1x04_Pitch5.08mm"
-			(at 219.71 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 219.71 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "37c23c4b-e3e3-4669-a800-d9401f0a851c")
-		)
-		(pin "2"
-			(uuid "486bc655-890d-4759-b0a0-bdee4b9b2c28")
-		)
-		(pin "1"
-			(uuid "fb102d2e-8e86-4609-be8b-92af5b186db1")
-		)
-		(pin "4"
-			(uuid "293f54fa-7772-4d6e-824a-ba3fc0a50c33")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -34981,6 +35589,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 205.74 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da8199c4-810c-402b-9925-d831dd1953eb")
+		(property "Reference" "#PWR075"
+			(at 205.74 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "148c2a2c-eb72-414b-a71f-9e926fc3634b")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 82.55 181.61 0)
 		(unit 1)
@@ -36836,94 +37521,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 50.8 243.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fbea2a02-70a5-48fc-a1b2-be924a1bf6a3")
-		(property "Reference" "J13"
-			(at 52.07 243.8399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 52.07 246.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Samtec_HPM_THT:Samtec_HPM-04-05-x-S_Straight_1x04_Pitch5.08mm"
-			(at 50.8 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 50.8 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "d89edac2-59c2-4fc6-aea7-8c41540fbbbd")
-		)
-		(pin "2"
-			(uuid "e9545bcb-b92f-4522-ad9f-44441afc923e")
-		)
-		(pin "1"
-			(uuid "4635dc4f-476b-4930-8f6b-d0f9d9df05b8")
-		)
-		(pin "4"
-			(uuid "ff429b2c-ae66-487e-901c-761e162dd280")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "J13")
 					(unit 1)
 				)
 			)
