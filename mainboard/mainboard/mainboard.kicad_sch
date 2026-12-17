@@ -837,315 +837,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x05_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x05_Socket"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x05, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x05_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 5.08) (xy -0.508 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 4.572)
-					(mid -0.5058 5.08)
-					(end 0 5.588)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.032)
-					(mid -0.5058 2.54)
-					(end 0 3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.588)
-					(mid -0.5058 -5.08)
-					(end 0 -4.572)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "DS1013-10SSIB1:DS1013-10SSIB1"
 			(pin_names
 				(offset 1.016)
@@ -2025,6 +1716,129 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8147,6 +7961,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "M3 holes\n"
+		(exclude_from_sim no)
+		(at 553.72 25.146 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "08a8b4eb-be06-46a5-9783-cda2d7e1a56b")
+	)
 	(text "SERVO ARMS CAN IN 1"
 		(exclude_from_sim no)
 		(at 363.982 290.576 0)
@@ -8219,7 +8043,7 @@
 	)
 	(text "Used for programming the STM and other functions"
 		(exclude_from_sim no)
-		(at 215.392 102.87 0)
+		(at 211.074 120.396 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8534,6 +8358,12 @@
 		(uuid "31d151ee-66a2-4228-b4db-0d47c7a644c6")
 	)
 	(junction
+		(at 553.72 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39884dd8-5458-4f60-a411-5f06997578cb")
+	)
+	(junction
 		(at 85.09 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8702,6 +8532,12 @@
 		(uuid "7d863e7c-4da5-486d-a4e3-6c19a5de1905")
 	)
 	(junction
+		(at 543.56 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e326956-61a6-4816-945e-4ed7fc669b73")
+	)
+	(junction
 		(at 200.66 341.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8844,6 +8680,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc7cd4a9-f24d-4f57-97a7-38513952d79b")
+	)
+	(junction
+		(at 533.4 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf41082d-b3a8-4f55-beab-309b0da7d55e")
 	)
 	(junction
 		(at 85.09 223.52)
@@ -9028,6 +8870,10 @@
 		(uuid "9142168b-77dc-4a28-932c-626b84fd7d2d")
 	)
 	(no_connect
+		(at 120.65 179.07)
+		(uuid "92d2e718-7edf-4bab-83fb-34bb3f08aec5")
+	)
+	(no_connect
 		(at 85.09 267.97)
 		(uuid "a6f8d4f0-2440-40ed-9ece-f66dc6a9c622")
 	)
@@ -9042,6 +8888,14 @@
 	(no_connect
 		(at 223.52 147.32)
 		(uuid "ee0256b8-d9f1-4edd-ba29-d2d335a2e431")
+	)
+	(no_connect
+		(at 120.65 176.53)
+		(uuid "fbeafb6e-74c0-4494-a34c-0bf06ba1f7aa")
+	)
+	(no_connect
+		(at 120.65 172.72)
+		(uuid "fd1d18d5-977d-460a-b590-317d3ed873df")
 	)
 	(wire
 		(pts
@@ -9185,6 +9039,16 @@
 	)
 	(wire
 		(pts
+			(xy 553.72 35.56) (xy 553.72 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c04eac4-b512-46d7-8bd4-31e0d7f78470")
+	)
+	(wire
+		(pts
 			(xy 49.53 46.99) (xy 49.53 49.53)
 		)
 		(stroke
@@ -9322,6 +9186,16 @@
 			(type default)
 		)
 		(uuid "1dc3ed34-6486-4ef0-8739-6ea85c52f6de")
+	)
+	(wire
+		(pts
+			(xy 543.56 38.1) (xy 553.72 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "205feaa7-1d35-4e63-8a2f-8558437b0e11")
 	)
 	(wire
 		(pts
@@ -9472,6 +9346,16 @@
 			(type default)
 		)
 		(uuid "2ce36256-8638-49a7-b2a8-a887cf6ab55c")
+	)
+	(wire
+		(pts
+			(xy 533.4 39.37) (xy 533.4 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1a1b6c-fec0-4285-a33e-ffa8c9b0fb76")
 	)
 	(wire
 		(pts
@@ -9705,16 +9589,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 171.45) (xy 69.85 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f056b1-68c8-4c0c-841b-49ffde8c4f54")
-	)
-	(wire
-		(pts
 			(xy 81.28 264.16) (xy 85.09 264.16)
 		)
 		(stroke
@@ -9815,16 +9689,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 116.84) (xy 220.98 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "552527f9-761a-4320-be6c-1b819711a089")
-	)
-	(wire
-		(pts
 			(xy 130.81 290.83) (xy 130.81 303.53)
 		)
 		(stroke
@@ -9892,16 +9756,6 @@
 			(type default)
 		)
 		(uuid "5a93642e-4e17-4bbc-b3a9-81c96404fb0c")
-	)
-	(wire
-		(pts
-			(xy 561.34 90.17) (xy 572.77 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a9413a0-bf7a-41b9-a980-eb51f6eae657")
 	)
 	(wire
 		(pts
@@ -10002,16 +9856,6 @@
 			(type default)
 		)
 		(uuid "677ded47-4d5c-46e2-b281-197eb967b5f1")
-	)
-	(wire
-		(pts
-			(xy 200.66 114.3) (xy 220.98 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "679e9f78-7861-4d48-b886-955d32bcdbbc")
 	)
 	(wire
 		(pts
@@ -10345,26 +10189,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 109.22) (xy 220.98 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ed9dedb-6fc5-4022-93ed-6af05fe20f30")
-	)
-	(wire
-		(pts
-			(xy 561.34 93.98) (xy 572.77 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f28fd5c-ec9f-40ac-97da-ad68c8e75467")
-	)
-	(wire
-		(pts
 			(xy 50.8 171.45) (xy 53.34 171.45)
 		)
 		(stroke
@@ -10485,6 +10309,16 @@
 	)
 	(wire
 		(pts
+			(xy 553.72 38.1) (xy 563.88 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b312fb0-9364-4815-94be-425c2aa7088f")
+	)
+	(wire
+		(pts
 			(xy 480.06 78.74) (xy 483.87 78.74)
 		)
 		(stroke
@@ -10502,6 +10336,16 @@
 			(type default)
 		)
 		(uuid "9c075c6a-3c03-49a3-8642-5b01f52b9c62")
+	)
+	(wire
+		(pts
+			(xy 563.88 35.56) (xy 563.88 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9eb58576-f244-4cc9-92ab-210e1061e58d")
 	)
 	(wire
 		(pts
@@ -10565,6 +10409,16 @@
 	)
 	(wire
 		(pts
+			(xy 533.4 38.1) (xy 533.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4a4f555-6987-40a1-9fd5-45f44cdc45a5")
+	)
+	(wire
+		(pts
 			(xy 85.09 182.88) (xy 85.09 185.42)
 		)
 		(stroke
@@ -10572,16 +10426,6 @@
 			(type default)
 		)
 		(uuid "a4f83dc3-7ddd-44aa-8a99-05e38d1d387b")
-	)
-	(wire
-		(pts
-			(xy 200.66 119.38) (xy 220.98 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6353e4d-b030-4962-bfbb-4be070c3ff59")
 	)
 	(wire
 		(pts
@@ -10775,6 +10619,16 @@
 	)
 	(wire
 		(pts
+			(xy 543.56 38.1) (xy 533.4 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e4ec1c-aae3-45ed-8e9c-8dec37731e13")
+	)
+	(wire
+		(pts
 			(xy 440.69 241.3) (xy 439.42 241.3)
 		)
 		(stroke
@@ -10895,16 +10749,6 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 90.17) (xy 401.32 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2868122-46a6-4961-adea-acefc46f29a9")
-	)
-	(wire
-		(pts
 			(xy 346.71 116.84) (xy 354.33 116.84)
 		)
 		(stroke
@@ -10952,16 +10796,6 @@
 			(type default)
 		)
 		(uuid "c5b6a70a-380a-44ef-bcc5-1c81bf06f1e9")
-	)
-	(wire
-		(pts
-			(xy 389.89 93.98) (xy 401.32 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c63a100a-b9d9-4fd4-ab0a-319909c9998b")
 	)
 	(wire
 		(pts
@@ -11175,16 +11009,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 111.76) (xy 220.98 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e06d3619-6627-44c0-a9a4-759f5e434a34")
-	)
-	(wire
-		(pts
 			(xy 35.56 339.09) (xy 35.56 341.63)
 		)
 		(stroke
@@ -11282,6 +11106,16 @@
 			(type default)
 		)
 		(uuid "eb66ad88-c0a3-4454-93c9-2db324da111d")
+	)
+	(wire
+		(pts
+			(xy 543.56 35.56) (xy 543.56 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecbcc806-f294-4788-80ef-45c2b9d03e20")
 	)
 	(wire
 		(pts
@@ -17775,16 +17609,6 @@
 		)
 		(uuid "0805438a-6e2f-4edd-a741-f95922ca8f8c")
 	)
-	(label "DEBUG_JTDO-SWO"
-		(at 200.66 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "09e70aa8-fd7e-4ac1-a19f-90e86d8da18f")
-	)
 	(label "CAN1-"
 		(at 548.64 369.57 0)
 		(effects
@@ -17995,16 +17819,6 @@
 		)
 		(uuid "3296f3c9-59a6-4429-ad6c-5ba6817de8d5")
 	)
-	(label "DEBUG_JTDI"
-		(at 120.65 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "347c9a7b-dc33-4948-b7bc-2b469ba44e21")
-	)
 	(label "FDCAN2_RX"
 		(at 120.65 160.02 0)
 		(effects
@@ -18185,16 +17999,6 @@
 		)
 		(uuid "5ebfd534-c0a3-43dc-ba64-3054712103b0")
 	)
-	(label "DEBUG_JTDI"
-		(at 200.66 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ee093b9-79fd-4fa2-8251-a6bc56335489")
-	)
 	(label "CAN1+"
 		(at 537.21 279.4 0)
 		(effects
@@ -18224,16 +18028,6 @@
 			(justify left bottom)
 		)
 		(uuid "60d967a6-6e3f-4e64-9b5a-2359d37ac467")
-	)
-	(label "DEBUG_JTDO-SWO"
-		(at 120.65 176.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "63cb3fe1-556f-4c02-9151-6672d23bd86b")
 	)
 	(label "CAN2+"
 		(at 389.89 109.22 0)
@@ -18514,26 +18308,6 @@
 			(justify left bottom)
 		)
 		(uuid "9703b2c5-7117-45af-8e5d-bdc285b6221d")
-	)
-	(label "DEBUG_JTMS-SWDIO"
-		(at 200.66 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9748e262-7eab-416a-ae11-49d528b04269")
-	)
-	(label "DEBUG_NJTRST"
-		(at 200.66 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "97794fc9-fbd9-4d09-95a4-455ef6a1f6ff")
 	)
 	(label "VCAP3"
 		(at 138.43 265.43 0)
@@ -18825,16 +18599,6 @@
 		)
 		(uuid "d450f03f-0823-445c-ab50-a4aa8fff4a5d")
 	)
-	(label "DEBUG_JTMS-SWCLK"
-		(at 200.66 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7750a13-4948-4106-bd2f-cf7f4f05f368")
-	)
 	(label "SPI2_NSS"
 		(at 120.65 245.11 0)
 		(effects
@@ -18904,16 +18668,6 @@
 			(justify left bottom)
 		)
 		(uuid "dfd2de4a-6956-4fc0-9eab-d451daec57b4")
-	)
-	(label "DEBUG_NJTRST"
-		(at 120.65 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dfe1a9ba-238b-4877-856b-3627a352ef57")
 	)
 	(label "SPI2_MISO"
 		(at 120.65 240.03 0)
@@ -19004,6 +18758,84 @@
 			(justify left bottom)
 		)
 		(uuid "ffad85ef-68ec-40f0-9b25-697b26938cdf")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 533.4 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01899f2d-f671-4d92-9441-39705845f215")
+		(property "Reference" "#PWR079"
+			(at 533.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 533.4 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 533.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 533.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4a31c88-a7cb-4f71-b669-0c3104203de1")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RT9013-33GB:RT9013-33GB")
@@ -31038,6 +30870,140 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 553.72 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8aa47668-55cf-4071-a990-6abb21248851")
+		(property "Reference" "H3"
+			(at 556.26 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MH3"
+			(at 556.26 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 553.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d58d56ff-f1e7-4554-a7c0-4e46deb28161")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 477.52 349.25 0)
 		(unit 1)
@@ -32636,97 +32602,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x05_Socket")
-		(at 226.06 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b065529a-2af5-4b96-8549-16d9892757bb")
-		(property "Reference" "J4"
-			(at 227.33 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x05_Socket"
-			(at 227.33 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Samtec_HPM_THT:Samtec_HPM-05-01-x-S_Straight_1x05_Pitch5.08mm"
-			(at 226.06 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 226.06 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "2d9adec7-9d94-4696-9a74-955a51d3be47")
-		)
-		(pin "1"
-			(uuid "d2bef08e-41e1-418d-a1fc-cca5237d291e")
-		)
-		(pin "2"
-			(uuid "3f44c9fc-2978-4a70-85aa-2d0bd8fd85a5")
-		)
-		(pin "5"
-			(uuid "f4215dc7-5ad3-4005-8ce3-fab388bf793e")
-		)
-		(pin "3"
-			(uuid "d5b79e12-a50a-4367-813b-ed675a8d231b")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 318.77 97.79 0)
 		(unit 1)
@@ -33583,6 +33458,140 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 563.88 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c61e673d-bc33-4348-8fed-efb37b234779")
+		(property "Reference" "H4"
+			(at 566.42 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MH4"
+			(at 566.42 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 563.88 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "081f9ff9-b6d5-46f0-9c35-6463d92c50b4")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -35257,6 +35266,273 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 543.56 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ddef656e-d36d-47c5-8fcd-c23048c97c7d")
+		(property "Reference" "H2"
+			(at 546.1 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MH2"
+			(at 546.1 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 543.56 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "836a00cd-fa3d-43aa-9b18-1a6f68b5479c")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 533.4 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e18582db-53ed-481c-bb1f-20893cbeb4c5")
+		(property "Reference" "H1"
+			(at 535.94 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MH1"
+			(at 535.94 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 533.4 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "705094b9-f926-40cf-ae1f-08176d3be89c")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "H1")
 					(unit 1)
 				)
 			)
