@@ -29928,7 +29928,7 @@
 		(uuid "5fb7f523-2bfc-48f3-a54f-8543c3798004")
 	)
 	(via
-		(at 196 96.1)
+		(at 195.05 97.15)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
