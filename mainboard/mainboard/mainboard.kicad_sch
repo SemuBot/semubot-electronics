@@ -8333,12 +8333,6 @@
 		(uuid "254c6835-a6c2-4a84-b4f3-d1c8a8046e18")
 	)
 	(junction
-		(at 57.15 232.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "28aaee36-a626-474a-965b-325587d5724f")
-	)
-	(junction
 		(at 85.09 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8505,6 +8499,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7591043d-1a25-4341-80a1-7205b1393d5a")
+	)
+	(junction
+		(at 57.15 267.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7816ef4c-a2a0-48e7-b2d7-9031dc8f4301")
 	)
 	(junction
 		(at 85.09 220.98)
@@ -9958,6 +9958,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 270.51) (xy 57.15 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7416d1e3-fafa-48d5-bddc-53ff699edc91")
+	)
+	(wire
+		(pts
 			(xy 354.33 116.84) (xy 354.33 120.65)
 		)
 		(stroke
@@ -10505,16 +10515,6 @@
 			(type default)
 		)
 		(uuid "a3c864eb-3bfd-4870-a61c-7adf2d344cad")
-	)
-	(wire
-		(pts
-			(xy 57.15 220.98) (xy 57.15 232.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a486580e-81d3-4b0c-8635-037df87412e7")
 	)
 	(wire
 		(pts
@@ -31086,6 +31086,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 57.15 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "810e46b4-4e1d-41d1-a6c3-3c8d38f9f9d8")
+		(property "Reference" "#PWR077"
+			(at 57.15 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 57.15 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb33a1d8-6fab-474d-af43-c006e21ec07e")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 497.84 243.84 90)
 		(unit 1)
@@ -33633,83 +33710,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "#PWR053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 57.15 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a6ff9ead-ea4a-4199-85bc-5dde1f2fc114")
-		(property "Reference" "#PWR077"
-			(at 57.15 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 57.15 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 57.15 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ef000f8-0b25-4377-a267-6b55685c8774")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "#PWR077")
 					(unit 1)
 				)
 			)
