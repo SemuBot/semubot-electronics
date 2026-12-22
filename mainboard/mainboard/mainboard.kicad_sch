@@ -8140,7 +8140,7 @@
 	)
 	(text "One 100nF for each VCAP pin"
 		(exclude_from_sim no)
-		(at 135.382 256.54 0)
+		(at 136.652 253.746 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8249,6 +8249,12 @@
 		(uuid "098feaa2-4090-4836-9f0a-2724a09d357c")
 	)
 	(junction
+		(at 138.43 276.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c2200fd-ff1a-4fb9-b5ca-7b31a372028f")
+	)
+	(junction
 		(at 146.05 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8259,12 +8265,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d37a6ba-fdb0-43fd-abf0-803b88d23186")
-	)
-	(junction
-		(at 130.81 303.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f365b72-c26d-4621-8b88-4b081d7a5d32")
 	)
 	(junction
 		(at 492.76 353.06)
@@ -8417,6 +8417,12 @@
 		(uuid "55027740-ad01-40f1-8b2c-06346c6cf0ff")
 	)
 	(junction
+		(at 138.43 288.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5548e733-e447-4564-8256-efc5c3c79876")
+	)
+	(junction
 		(at 331.47 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8513,6 +8519,12 @@
 		(uuid "78c4c3f4-f758-4fb0-9414-24bb241ec0e7")
 	)
 	(junction
+		(at 130.81 288.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b15702a-c495-469e-9aa3-22a8514b043c")
+	)
+	(junction
 		(at 477.52 341.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8529,6 +8541,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "852afc76-1421-4811-90d6-b7028fb871a7")
+	)
+	(junction
+		(at 138.43 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88b70aaa-eb09-4bfb-9c60-3c4262aed4bb")
 	)
 	(junction
 		(at 500.38 353.06)
@@ -8573,6 +8591,12 @@
 		(uuid "97d56bbf-938e-4e6f-9cc8-b9e2ed092613")
 	)
 	(junction
+		(at 130.81 276.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a4777b9-5b81-4157-b79a-4ccac7d4cc8e")
+	)
+	(junction
 		(at 466.09 287.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8583,12 +8607,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a495b12a-2c30-4661-8109-07bfa6961f2d")
-	)
-	(junction
-		(at 130.81 278.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7429870-a89b-4a84-b419-6f95f00c83ab")
 	)
 	(junction
 		(at 124.46 349.25)
@@ -8619,12 +8637,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b179b2ba-e46e-4098-934b-bb4af6d09bcd")
-	)
-	(junction
-		(at 130.81 290.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2212108-63d9-4973-8f52-7933f71b02ca")
 	)
 	(junction
 		(at 85.09 241.3)
@@ -8847,6 +8859,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fdb5e4ac-12bc-44d8-b4d5-b5e709132b0b")
+	)
+	(junction
+		(at 130.81 300.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe1906ba-a3ba-48aa-829c-c74e12aa17aa")
 	)
 	(junction
 		(at 73.66 341.63)
@@ -9118,6 +9136,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 261.62) (xy 138.43 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171fb93b-57de-43be-a1b3-5315b5b712ce")
+	)
+	(wire
+		(pts
 			(xy 492.76 349.25) (xy 492.76 353.06)
 		)
 		(stroke
@@ -9208,6 +9236,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 276.86) (xy 138.43 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22ab5a40-750e-4905-b1d9-a3e5af86d91b")
+	)
+	(wire
+		(pts
 			(xy 99.06 341.63) (xy 111.76 341.63)
 		)
 		(stroke
@@ -9245,16 +9283,6 @@
 			(type default)
 		)
 		(uuid "27739aa7-4986-42ea-a5ac-0011cd52cb4f")
-	)
-	(wire
-		(pts
-			(xy 130.81 278.13) (xy 130.81 265.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27a0ed54-3e0e-431b-ab00-9fcdc3ecca4f")
 	)
 	(wire
 		(pts
@@ -9708,7 +9736,17 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 290.83) (xy 130.81 303.53)
+			(xy 139.7 288.29) (xy 138.43 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5534b159-a309-4ecb-bc88-dc3d8703bd14")
+	)
+	(wire
+		(pts
+			(xy 130.81 265.43) (xy 130.81 276.86)
 		)
 		(stroke
 			(width 0)
@@ -9878,6 +9916,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 276.86) (xy 138.43 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6759560f-831c-4860-a7d2-fba980da3058")
+	)
+	(wire
+		(pts
 			(xy 490.22 109.22) (xy 490.22 97.79)
 		)
 		(stroke
@@ -9955,6 +10003,16 @@
 			(type default)
 		)
 		(uuid "6d4e27b0-917c-4999-9798-8b094d047ff5")
+	)
+	(wire
+		(pts
+			(xy 130.81 300.99) (xy 130.81 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fa441f5-2052-4220-845c-0d638df5d6ef")
 	)
 	(wire
 		(pts
@@ -10078,16 +10136,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 317.5) (xy 130.81 303.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e0b45f6-de31-4aa6-b25b-5c3700520b0c")
-	)
-	(wire
-		(pts
 			(xy 43.18 171.45) (xy 50.8 171.45)
 		)
 		(stroke
@@ -10145,6 +10193,16 @@
 			(type default)
 		)
 		(uuid "81d09e44-1e79-46de-9ad1-b6160f56aaaf")
+	)
+	(wire
+		(pts
+			(xy 130.81 276.86) (xy 130.81 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "832c1fe2-ef39-4fea-9307-5e5aeceae44c")
 	)
 	(wire
 		(pts
@@ -10245,6 +10303,16 @@
 			(type default)
 		)
 		(uuid "8d946a85-63bd-42b9-a62f-ea787df25d18")
+	)
+	(wire
+		(pts
+			(xy 140.97 265.43) (xy 138.43 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc5c3a5-cb74-4667-a8ac-94e549adfb13")
 	)
 	(wire
 		(pts
@@ -10355,6 +10423,16 @@
 			(type default)
 		)
 		(uuid "94ea1cac-d7cc-4302-b1ab-28fd5f10be61")
+	)
+	(wire
+		(pts
+			(xy 130.81 288.29) (xy 130.81 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9504449c-437c-4267-a20f-e051abe5ebd3")
 	)
 	(wire
 		(pts
@@ -10565,16 +10643,6 @@
 			(type default)
 		)
 		(uuid "a80a6030-3dcd-4b2b-953f-8fce5d155c47")
-	)
-	(wire
-		(pts
-			(xy 130.81 278.13) (xy 130.81 290.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8fa4256-cf81-4989-bca4-a883ac19db55")
 	)
 	(wire
 		(pts
@@ -11088,6 +11156,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 265.43) (xy 138.43 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd806d72-670e-472b-a97e-5cf8d28e31d3")
+	)
+	(wire
+		(pts
 			(xy 466.09 306.07) (xy 494.03 306.07)
 		)
 		(stroke
@@ -11275,6 +11353,16 @@
 			(type default)
 		)
 		(uuid "f9f818b6-f454-4f5c-96bc-3b83d53ad8d8")
+	)
+	(wire
+		(pts
+			(xy 138.43 288.29) (xy 138.43 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa39d5a8-3804-4218-bd04-5d94c0b4e540")
 	)
 	(wire
 		(pts
@@ -17709,7 +17797,7 @@
 		(uuid "0caf8964-7339-49a3-9696-b4a9f835044e")
 	)
 	(label "VCAP2"
-		(at 138.43 290.83 0)
+		(at 139.7 288.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18039,7 +18127,7 @@
 		(uuid "59961c38-5784-43cf-bf9d-ac6a685798dc")
 	)
 	(label "VCAP4"
-		(at 138.43 278.13 0)
+		(at 139.7 276.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18399,7 +18487,7 @@
 		(uuid "9703b2c5-7117-45af-8e5d-bdc285b6221d")
 	)
 	(label "VCAP3"
-		(at 138.43 265.43 0)
+		(at 140.97 265.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18429,7 +18517,7 @@
 		(uuid "a1fac5b4-afed-4b91-ac96-b945a7cc583f")
 	)
 	(label "VCAP1"
-		(at 138.43 303.53 0)
+		(at 138.43 300.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21053,8 +21141,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 134.62 290.83 270)
+		(lib_id "power:+3.3V")
+		(at 138.43 261.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21062,31 +21150,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0d3b8882-f2c7-4836-bf3a-7a7c463a266f")
-		(property "Reference" "C16"
-			(at 136.398 294.386 0)
+		(uuid "0c677c00-f274-4ca5-bfd1-53c33c9f1329")
+		(property "Reference" "#PWR078"
+			(at 138.43 265.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 133.858 294.386 0)
+		(property "Value" "+3.3V"
+			(at 138.43 256.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 130.81 291.7952 0)
+		(property "Footprint" ""
+			(at 138.43 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21097,7 +21184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 290.83 0)
+			(at 138.43 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21107,63 +21194,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 134.62 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HEIGHT" ""
-			(at 134.62 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_NAME" ""
-			(at 134.62 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" ""
-			(at 134.62 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" ""
-			(at 134.62 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PRICE-STOCK" ""
-			(at 134.62 290.83 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 138.43 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21174,15 +21206,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0506ad3a-2d65-40c0-91d9-5843b9e8fc30")
-		)
-		(pin "2"
-			(uuid "96e37223-62d7-44ec-aad5-13472bb4ce45")
+			(uuid "e52b0a0f-425b-488d-96fd-444f5e575c32")
 		)
 		(instances
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "C16")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -23214,142 +23243,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 134.62 278.13 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2293cfa0-e7a6-4863-9644-0ba599010166")
-		(property "Reference" "C15"
-			(at 136.398 281.686 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 133.858 281.686 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 130.81 279.0952 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HEIGHT" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_NAME" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PRICE-STOCK" ""
-			(at 134.62 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "646c578a-e2c6-4438-8ef4-ceaa1a83685e")
-		)
-		(pin "2"
-			(uuid "670845a5-f863-46b2-a2b9-094c70d4b971")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 561.34 148.59 90)
 		(unit 1)
@@ -23478,6 +23371,142 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 134.62 300.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a41ee43-0ccd-4810-acfe-2b2839ea3bf8")
+		(property "Reference" "C44"
+			(at 133.604 296.926 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 135.89 297.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 130.81 301.9552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 134.62 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3ce2dd08-8dab-499a-bf08-d63228eb4fd2")
+		)
+		(pin "1"
+			(uuid "ba40aa71-ee45-4ea5-a9bd-6827cc389383")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -28079,142 +28108,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 134.62 265.43 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ca5c18f-e2ab-487e-b456-c0a1f4f66654")
-		(property "Reference" "C14"
-			(at 136.398 268.986 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 133.858 268.986 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 130.81 266.3952 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HEIGHT" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_NAME" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PRICE-STOCK" ""
-			(at 134.62 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "042bcf8f-f693-406a-bf09-c514661d0b8b")
-		)
-		(pin "2"
-			(uuid "1121cf41-05ab-47dd-a716-51459140fc50")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 175.26 57.15 0)
 		(unit 1)
@@ -29992,142 +29885,6 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 134.62 303.53 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "771faeb2-1fc0-4925-a5f4-9bc19cb89e1a")
-		(property "Reference" "C17"
-			(at 136.398 307.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 133.858 307.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 130.81 304.4952 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "HEIGHT" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_NAME" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MOUSER_PRICE-STOCK" ""
-			(at 134.62 303.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1b61a5a7-f88a-4635-94ee-c8a44cd76266")
-		)
-		(pin "2"
-			(uuid "7b049c85-3738-4ecc-9642-af8ac41a3463")
-		)
-		(instances
-			(project "mainboard"
-				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
-					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -35375,6 +35132,142 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 134.62 276.86 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf2ad49f-8b70-4931-9012-9f57f7074ce3")
+		(property "Reference" "C42"
+			(at 133.604 272.796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 135.89 273.304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 130.81 277.8252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 134.62 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "43f0cbf9-949e-4f70-a068-71593337cf26")
+		)
+		(pin "1"
+			(uuid "1248627f-85f2-4afb-9619-056c39a1578e")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 478.79 302.26 0)
 		(unit 1)
 		(body_style 1)
@@ -37731,6 +37624,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 134.62 265.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f22c92f1-07c4-4bcf-845d-8cf12776e740")
+		(property "Reference" "C41"
+			(at 133.604 261.366 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 135.89 261.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 130.81 266.3952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 134.62 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "03faf57a-8b78-424c-9b8f-e7a91daa9bfd")
+		)
+		(pin "1"
+			(uuid "007f58e5-9f98-4a2c-ab50-2b834af9d791")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 443.23 337.82 0)
 		(unit 1)
@@ -38314,6 +38343,142 @@
 			(project "mainboard"
 				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 134.62 288.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc9c872e-2398-456e-a2d3-24783a22692e")
+		(property "Reference" "C43"
+			(at 133.604 284.226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 135.89 284.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 130.81 289.2552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 134.62 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2f29c8c7-080f-4041-b1dd-e35d5adf83a9")
+		)
+		(pin "1"
+			(uuid "594bdf78-68d4-4bac-8c20-e3342bae6581")
+		)
+		(instances
+			(project "mainboard"
+				(path "/bae6a76d-00fc-466c-91d7-2e622508fcf8"
+					(reference "C43")
 					(unit 1)
 				)
 			)
